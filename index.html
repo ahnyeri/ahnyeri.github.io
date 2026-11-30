@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>안예리 | 웹툰 연구와 만화 창작</title>
-  <meta name="description" content="웹툰 연구자이자 만화 창작자 안예리의 연구와 작업. Yeri Ahn, webtoon researcher and comics artist.">
+  <title>안예리 | 웹툰 작가, 연구자</title>
+  <meta name="description" content="웹툰 작가이자 연구자 안예리의 작업과 연구. Ahn Yeri, webtoon artist and researcher.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="안예리 | Yeri Ahn">
+  <meta property="og:title" content="안예리 | Ahn Yeri">
   <meta property="og:description" content="웹툰이 만들어지고 읽히는 조건을 연구하고, 직접 그립니다.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -22,268 +22,328 @@
     })();
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
 
-<!-- 낙관(도장) 그림: 페이지 안에서 여러 번 재사용합니다. 수정하지 않아도 됩니다. -->
-<svg class="defs" aria-hidden="true" focusable="false">
-  <defs>
-    <filter id="stamp-ink" x="-6%" y="-6%" width="112%" height="112%">
-      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.2 0 0 0 1.45" result="specks"/>
-      <feComposite in="SourceGraphic" in2="specks" operator="out" result="worn"/>
-      <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="2" seed="9" result="edge"/>
-      <feDisplacementMap in="worn" in2="edge" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>
-    <symbol id="seal" viewBox="0 0 100 100"><path fill="#B0392B" d="M12.95 6.07 L17.58 5.96 L21.23 6.1 L24.99 6.01 L29.59 6.32 L33.11 5.78 L37.22 6.34 L41.99 5.5 L46.42 6.51 L50.17 6.13 L53.73 5.47 L58.25 5.52 L61.99 5.72 L65.93 5.96 L70.49 6.38 L74.69 6.15 L78.78 6.18 L82.84 5.76 L87.55 6.55 L90.05 6.76 L91.75 7.75 L93.24 9.85 L94.29 12.89 L94.38 16.99 L94.5 21.6 L93.45 25.01 L94.45 29.41 L94.53 33.44 L93.53 37.81 L94.31 41.52 L93.55 45.7 L94.51 50.28 L93.58 53.83 L93.56 57.74 L94.33 61.98 L94.07 66.39 L93.66 70.81 L93.59 74.82 L93.58 78.69 L93.68 82.64 L94.52 87.33 L93.25 90.1 L91.63 91.83 L90.07 93.62 L86.56 94.54 L82.57 93.73 L79.08 93.81 L74.44 93.53 L70.1 94.09 L66.16 94.11 L62.19 93.95 L58.73 93.98 L54.19 94.4 L49.65 93.62 L46.34 94.35 L41.5 93.66 L37.93 94.48 L33.22 94.5 L29.86 94.11 L25.25 93.56 L20.71 94.51 L16.82 94.23 L12.73 94.36 L10.43 93.24 L7.69 92.19 L6.06 89.38 L6.07 87.39 L6.13 82.65 L6.46 78.45 L5.47 74.41 L5.94 70.07 L5.64 66.3 L6.08 61.93 L5.85 58.65 L6.53 54.28 L6.21 50.09 L5.6 45.38 L5.47 42.23 L6.22 38.18 L5.47 33.71 L5.98 29.7 L5.8 25.88 L5.53 21.27 L6.26 17.55 L6.26 13.22 L6.86 10.78 L7.89 8.25 L10.76 6.94 Z"/><path fill="#F2EEE5" d="M55.81 46.76Q55.11 46.76 55 45.83Q54.92 45.2 54.87 44.37Q54.81 43.54 54.79 42.76Q54.77 41.98 54.77 41.54V32.84Q54.07 32.88 53.4 32.99Q52.74 33.1 52 33.29Q51.3 33.47 50.67 33.21Q50.52 33.14 50.31 33.07Q50.11 32.99 49.89 32.88Q48.85 34.21 47.26 34.99Q45.67 35.77 43.78 35.77Q41.68 35.77 39.88 34.88Q38.09 33.99 37.01 32.31Q35.94 30.62 35.94 28.26Q35.94 26.04 37.03 24.3Q38.12 22.56 39.95 21.54Q41.79 20.52 44.01 20.52Q46.04 20.52 47.63 21.23Q49.22 21.93 50.19 23.33Q51.33 23.45 52.46 23.43Q53.59 23.41 54.77 23.26V21.71Q54.77 20.67 54.7 20.13Q54.62 19.6 54.37 19.25Q54.11 18.89 53.59 18.49Q53.22 18.19 53.05 17.93Q52.89 17.67 53.07 17.3Q53.7 16.05 54.92 16.42Q55.66 16.64 56.35 17.01Q57.03 17.38 57.55 17.75Q58.25 18.23 58.25 18.67Q58.14 19.15 58.1 20Q58.07 20.86 58.07 21.71V41.35Q58.07 42.06 57.95 42.96Q57.84 43.87 57.59 44.74Q57.33 45.61 56.9 46.18Q56.48 46.76 55.81 46.76ZM61.43 48.09Q60.77 48.09 60.58 47.16Q60.47 46.5 60.42 45.59Q60.36 44.68 60.34 43.85Q60.32 43.02 60.32 42.57V20.3Q60.32 19.26 60.25 18.75Q60.17 18.23 59.92 17.88Q59.66 17.53 59.03 17.08Q58.66 16.79 58.49 16.53Q58.33 16.27 58.51 15.86Q59.1 14.68 60.36 14.97Q61.21 15.19 62.01 15.6Q62.8 16.01 63.39 16.42Q64.06 16.86 64.06 17.3Q63.99 17.78 63.88 18.64Q63.76 19.49 63.76 20.34L63.73 42.39Q63.73 43.09 63.63 44.05Q63.54 45.02 63.28 45.94Q63.02 46.87 62.58 47.48Q62.14 48.09 61.43 48.09ZM43.6 33.1Q45.49 33.1 46.8 31.79Q48.11 30.48 48.11 28.07Q48.11 25.55 46.87 24.31Q45.63 23.08 43.86 23.08Q41.93 23.08 40.66 24.46Q39.38 25.85 39.38 28.22Q39.38 30.7 40.62 31.9Q41.86 33.1 43.6 33.1ZM51 30.92Q51.96 30.96 52.89 30.92Q53.81 30.88 54.77 30.77V25.26Q54.14 25.33 53.55 25.42Q52.96 25.52 52.33 25.67Q51.96 25.78 51.76 25.74Q51.55 25.7 51.26 25.59Q51.55 26.78 51.55 28.07Q51.55 29.59 51 30.92Z"/><path fill="#F2EEE5" d="M41.25 76.64Q40.18 76.57 39.61 75.64Q39.03 74.72 39.03 73.46V67.39Q38.99 67.06 38.51 66.76Q38.11 66.54 37.64 66.21Q37.18 65.87 37.14 65.69Q37.11 65.28 37.39 64.76Q37.66 64.24 38.07 64.21Q38.7 64.24 39.42 64.32Q40.14 64.39 40.84 64.43Q42.84 64.47 44.86 64.37Q46.88 64.28 48.91 64.06Q48.98 63.43 49.08 62.41Q49.17 61.4 49.26 60.43Q49.35 59.47 49.35 59.03Q49.35 58.69 49.23 58.6Q49.1 58.51 48.87 58.51Q48.06 58.51 46.58 58.58Q45.1 58.66 43.58 58.81Q43.03 58.84 42.36 58.94Q41.7 59.03 40.99 59.21Q40.25 59.36 39.98 59.32Q39.7 59.29 39.36 59.03Q39.11 58.84 38.74 58.47Q38.37 58.1 38.09 57.75Q37.81 57.4 37.77 57.29Q37.74 57.03 38.03 56.64Q38.33 56.25 38.74 56.18Q40.18 56.44 41.64 56.47Q43.1 56.51 44.58 56.47Q45.91 56.4 47.28 56.31Q48.65 56.22 49.69 55.85Q49.98 55.73 50.17 55.72Q50.35 55.7 50.69 55.81L53.17 56.55Q53.72 56.81 53.54 57.44Q53.39 57.92 53.2 58.53Q53.02 59.14 52.87 59.73L51.83 63.8Q52.2 64.06 52.67 64.54Q53.13 65.02 53.13 65.1Q53.13 65.58 52.8 66.06Q52.46 66.54 52.02 66.61Q50.87 66.54 49.21 66.58Q47.54 66.61 45.77 66.67Q43.99 66.72 42.55 66.83V72.35Q42.55 73.01 42.79 73.22Q43.03 73.42 43.43 73.42Q45.36 73.42 47.32 73.16Q49.28 72.9 51.06 72.5Q52.83 72.09 54.16 71.66Q55.5 71.24 56.09 70.98Q56.72 70.68 57.05 70.87Q57.38 71.05 57.38 71.42Q57.42 72.53 55.27 73.49Q54.24 73.94 52.56 74.48Q50.87 75.01 48.87 75.49Q46.88 75.97 44.88 76.29Q42.88 76.6 41.25 76.64ZM60.16 85.15Q59.53 85.15 59.34 84.22Q59.23 83.6 59.18 82.71Q59.12 81.82 59.12 80.97Q59.12 80.12 59.12 79.64V57.77Q59.12 57.7 59.12 57.55Q59.12 56.25 58.92 55.51Q58.72 54.77 57.53 54.07Q57.31 53.92 57.12 53.74Q56.94 53.55 56.94 53.29Q56.94 52.89 57.35 52.37Q57.75 51.85 58.35 51.85Q58.75 51.85 59.46 52.05Q60.16 52.26 60.9 52.57Q61.64 52.89 62.16 53.22Q62.86 53.66 62.86 54.11Q62.82 54.59 62.69 55.68Q62.56 56.77 62.56 57.77L62.53 79.45Q62.53 80.15 62.42 81.12Q62.3 82.08 62.03 83Q61.75 83.93 61.29 84.54Q60.82 85.15 60.16 85.15Z"/></symbol>
-  </defs>
-</svg>
-
 <a class="skip" href="#main"><span lang="ko">본문으로 건너뛰기</span><span lang="en">Skip to content</span></a>
 
 <header class="masthead">
-  <a class="brand" href="#top">
-    <svg class="brand-seal" viewBox="0 0 100 100" aria-hidden="true"><use href="#seal"/></svg>
-    <span lang="ko">안예리</span><span lang="en">Yeri Ahn</span>
-  </a>
-  <nav class="nav" aria-label="Sections">
-    <a href="#research"><span lang="ko">연구</span><span lang="en">Research</span></a>
-    <a href="#publications"><span lang="ko">논문</span><span lang="en">Publications</span></a>
-    <a href="#works"><span lang="ko">작업</span><span lang="en">Works</span></a>
-    <a href="#activities"><span lang="ko">활동</span><span lang="en">Activities</span></a>
-    <a href="#cv"><span lang="ko">이력</span><span lang="en">CV</span></a>
-    <a href="#contact"><span lang="ko">연락</span><span lang="en">Contact</span></a>
-  </nav>
-  <div class="lang-switch" role="group" aria-label="Language">
-    <button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
-    <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+  <div class="masthead-inner">
+    <a class="brand" href="#top"><span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#works"><span lang="ko">작업</span><span lang="en">Works</span></a>
+      <a href="#research"><span lang="ko">연구</span><span lang="en">Research</span></a>
+      <a href="#activities"><span lang="ko">활동</span><span lang="en">Activities</span></a>
+      <a href="#cv"><span lang="ko">이력</span><span lang="en">CV</span></a>
+      <a href="#contact"><span lang="ko">연락</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- ───────────── 첫 화면 ───────────── -->
-  <section class="hero" id="top">
-    <div class="signature">
-      <h1 class="hero-name"><span lang="ko">안예리</span><span lang="en">Yeri Ahn</span></h1>
-      <svg class="hero-seal" viewBox="0 0 100 100" role="img" aria-label="낙관 Seal"><use href="#seal"/></svg>
-    </div>
+  <!-- ═════════ 첫 화면 ═════════
+       ✏️ 대표 그림: images/hero.jpg 로 올리면 자동으로 바뀝니다. (세로 4:5 권장) -->
+  <section class="hero wrap" id="top">
     <div class="hero-text">
+      <p class="hero-role"><span lang="ko">웹툰 작가이자 연구자</span><span lang="en">Webtoon artist and researcher</span></p>
+      <h1 class="hero-name"><span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></h1>
       <p class="hero-statement">
-        <span lang="ko">웹툰이 만들어지고<br>읽히는 조건을 연구하고,<br>직접 그립니다.</span>
-        <span lang="en">I study how webtoons<br>are made and read,<br>and I draw comics myself.</span>
+        <span lang="ko">웹툰이 만들어지고 읽히는 조건을 연구하고, 직접 그립니다.</span>
+        <span lang="en">I study how webtoons are made and read, and I draw them myself.</span>
       </p>
-      <p class="hero-intro" lang="ko">부산대학교 대학원 디자인학과 석사과정에서 웹툰을 연구하고 있습니다. 플랫폼이 연령등급을 독자에게 어떻게 전달하는지, 창작 도구와 작업 환경의 변화가 작가의 일을 어떻게 바꾸는지를 주로 살핍니다. 연구와 함께 만화와 일러스트를 그립니다.</p>
-      <p class="hero-intro" lang="en">I am an MA student at Pusan National University (Department of Design), researching webtoons. My work looks at how platforms communicate age ratings to readers, and how changing tools and working conditions reshape what artists do. Alongside research, I draw comics and illustrations.</p>
+      <p class="hero-intro" lang="ko">부산대학교 대학원 디자인학과 석사과정. 〈사랑은 비를 타고〉(네이버시리즈), 〈이너뷰티 클리닉〉(케이툰·블라이스)을 연재했고, 지금은 웹툰 플랫폼의 연령등급과 창작 환경을 연구합니다.</p>
+      <p class="hero-intro" lang="en">MA student, Department of Design, Pusan National University. I have serialized webtoons including 〈사랑은 비를 타고〉 (Naver Series) and 〈이너뷰티 클리닉〉 (KTOON, Blice), and now research age ratings on webtoon platforms and the conditions of creative work.</p>
+      <p class="hero-actions">
+        <a class="btn" href="#works"><span lang="ko">작업 보기</span><span lang="en">See works</span></a>
+        <a class="link" href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a>
+      </p>
     </div>
+    <figure class="hero-figure">
+      <button class="frame frame--hero" type="button" data-file="images/hero.jpg" aria-label="대표 그림 크게 보기 / View image">
+        <img src="images/hero.jpg" alt="안예리 대표 그림 / Ahn Yeri, featured illustration" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+      </button>
+    </figure>
   </section>
 
-  <!-- ───────────── 연구 관심 ───────────── -->
-  <section class="section" id="research" aria-labelledby="h-research">
-    <h2 class="section-label" id="h-research"><span lang="ko">연구</span><span lang="en">Research</span></h2>
-    <div class="section-body">
-      <dl class="interests">
-        <div class="interest">
-          <dt><span lang="ko">연령등급과 독자</span><span lang="en">Age ratings and readers</span></dt>
-          <dd lang="ko">웹툰 플랫폼이 연령등급을 어디에, 어떻게 표시하는지, 그리고 그 정보가 실제 독자에게 닿는지를 자율규제와 파라텍스트의 관점에서 봅니다.</dd>
-          <dd lang="en">Where and how webtoon platforms display age ratings, and whether that information actually reaches readers, read through self-regulation and paratext.</dd>
-        </div>
-        <div class="interest">
-          <dt><span lang="ko">창작 환경과 기술</span><span lang="en">Tools and the working artist</span></dt>
-          <dd lang="ko">출판만화에서 웹툰으로, 손에서 디지털 도구로. 창작 환경의 변화가 작가의 몸과 작업 방식에 남기는 흔적을 살핍니다.</dd>
-          <dd lang="en">From print comics to webtoons, from the hand to digital tools: how changes in the working environment leave traces on artists' bodies and methods.</dd>
-        </div>
-        <div class="interest">
-          <dt><span lang="ko">장르 서사와 여성 인물</span><span lang="en">Genre and women characters</span></dt>
-          <dd lang="ko">로맨스판타지의 ‘악녀’처럼, 장르가 여성 인물을 규정하는 방식을 다시 읽습니다.</dd>
-          <dd lang="en">Rereading how genre defines women characters, such as the “villainess” of romance fantasy.</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
+  <!-- ═════════ 작업 ═════════
+       ✏️ 그림 넣는 법: 각 칸의 data-file 에 적힌 이름 그대로 images 폴더에 올리면 자동으로 바뀝니다.
+       ✏️ 작품을 추가하려면 <figure class="work"> … </figure> 한 덩어리를 복사해 붙여 넣으세요. -->
+  <section class="section" id="works" aria-labelledby="h-works">
+    <div class="wrap">
+      <h2 class="section-title" id="h-works"><span lang="ko">작업</span><span lang="en">Works</span></h2>
 
-  <!-- ───────────── 논문·발표 ─────────────
-       ✏️ 논문을 추가하려면: <article class="entry"> … </article> 한 덩어리를 통째로 복사해서
-          바로 위나 아래에 붙여 넣고 글자만 바꾸세요. 최신 논문이 위로 오게 두면 좋습니다. -->
-  <section class="section" id="publications" aria-labelledby="h-publications">
-    <h2 class="section-label" id="h-publications"><span lang="ko">논문</span><span lang="en">Publications</span></h2>
-    <div class="section-body">
+      <h3 class="sub-title"><span lang="ko">연재</span><span lang="en">Serials</span></h3>
+      <div class="grid grid--serial">
 
-      <h3 class="group-heading"><span lang="ko">학술지 논문</span><span lang="en">Journal articles</span></h3>
-
-      <article class="entry">
-        <p class="entry-when"><span lang="ko">게재 예정</span><span lang="en">In press</span></p>
-        <div class="entry-body">
-          <h4 class="entry-title"><span lang="ko">15세이용가는 어떻게 전달되는가</span><span lang="en">[How Is the “15+” Rating Communicated?]</span></h4>
-          <p class="entry-meta" lang="ko">안예리, 윤기헌(교신저자). 『만화애니메이션연구』, 한국만화애니메이션학회.</p>
-          <p class="entry-meta" lang="en">Yeri Ahn and <mark class="fill">[윤기헌 영문 표기]</mark> (corresponding author). <cite>Cartoon and Animation Studies</cite>, Korean Society of Cartoon and Animation Studies. In Korean.</p>
-          <p class="entry-note" lang="ko">웹툰 자율규제 협약사 플랫폼의 iOS 앱을 대상으로, 15세이용가 등급 정보의 표시와 도달, 접근을 분석했습니다.</p>
-          <p class="entry-note" lang="en">Analyzes how 15+ rating information is displayed, how it reaches readers, and how it bears on access, in the iOS apps of platforms that signed Korea’s webtoon self-regulation agreement.</p>
-        </div>
-      </article>
-
-      <h3 class="group-heading"><span lang="ko">학술대회 발표</span><span lang="en">Conference presentations</span></h3>
-
-      <article class="entry">
-        <p class="entry-when">2026</p>
-        <div class="entry-body">
-          <h4 class="entry-title"><span lang="ko">15세이용가는 어떻게 전달되는가</span><span lang="en">[How Is the “15+” Rating Communicated?]</span></h4>
-          <p class="entry-meta" lang="ko">2026 한국만화웹툰학회(COWEKO) 겨울 학술대회. 발표 예정.</p>
-          <p class="entry-meta" lang="en">COWEKO 2026 Winter Conference. Forthcoming.</p>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- ───────────── 작업 ─────────────
-       ✏️ 작품 이미지 넣는 법: images 폴더에 아래 이름 그대로 올리면 자동으로 바뀝니다.
-          images/connected.jpg  ·  images/tomato-series.jpg
-          (파일이 없으면 '작품 이미지 자리' 그림이 대신 보입니다.) -->
-  <section class="section section--wide" id="works" aria-labelledby="h-works">
-    <h2 class="section-label" id="h-works"><span lang="ko">작업</span><span lang="en">Works</span></h2>
-    <div class="section-body">
-      <div class="panels">
-
-        <figure class="work work--lead">
-          <div class="panel">
-            <img src="images/connected.jpg" width="1000" height="1000" loading="lazy"
-                 alt="커넥티드 / Connected"
-                 onerror="this.onerror=null;this.src='images/placeholder-connected.svg'">
-          </div>
+        <figure class="work">
+          <button class="frame frame--cover" type="button" data-file="images/serial-innerbeauty.jpg" aria-label="크게 보기 / View">
+            <img src="images/serial-innerbeauty.jpg" alt="〈이너뷰티 클리닉〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
           <figcaption>
-            <h3 class="work-title"><span lang="ko">커넥티드 (가제)</span><span lang="en">Connected (working title)</span></h3>
-            <p class="work-meta"><span lang="ko">2026, 인쇄용 일러스트, 제작 중</span><span lang="en">2026, illustration for print, in progress</span></p>
-            <p class="work-note" lang="ko">작은 토마토 캐릭터들이 모여 멀리서 보면 하나의 지구가 되는 모자이크 일러스트입니다. 다양함이 결국 세상을 만든다는 생각에서 출발했습니다.</p>
-            <p class="work-note" lang="en">A mosaic illustration in which small tomato characters gather into a single Earth when seen from afar. It began from the idea that diversity is what makes the world.</p>
+            <p class="work-title">〈이너뷰티 클리닉〉</p>
+            <p class="work-meta" lang="ko">케이툰·블라이스 연재, 20부작 완결<br>2024.05–2024.08</p>
+            <p class="work-meta" lang="en">KTOON and Blice, 20 episodes, completed<br>May–Aug 2024</p>
           </figcaption>
         </figure>
 
         <figure class="work">
-          <div class="panel">
-            <img src="images/tomato-series.jpg" width="800" height="1000" loading="lazy"
-                 alt="토마토 연작 / Tomato series"
-                 onerror="this.onerror=null;this.src='images/placeholder-tomato-series.svg'">
-          </div>
+          <button class="frame frame--cover" type="button" data-file="images/serial-loverain.jpg" aria-label="크게 보기 / View">
+            <img src="images/serial-loverain.jpg" alt="〈사랑은 비를 타고〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
           <figcaption>
-            <h3 class="work-title"><span lang="ko">토마토 연작</span><span lang="en">Tomato series</span></h3>
-            <p class="work-meta"><span lang="ko">연작 일러스트, 전시용</span><span lang="en">Illustration series for exhibition</span></p>
-            <p class="work-note" lang="ko">붉은 토마토 무리 사이의 초록 토마토 한 알. 「커넥티드」와 같은 2D 캐릭터 그림체로 이어지는 연작입니다.</p>
-            <p class="work-note" lang="en">One green tomato among the red. A series drawn in the same 2D character style as <cite>Connected</cite>.</p>
+            <p class="work-title">〈사랑은 비를 타고〉</p>
+            <p class="work-meta" lang="ko">네이버시리즈 연재, 52부작 완결<br>2021.02–2022.04</p>
+            <p class="work-meta" lang="en">Naver Series, 52 episodes, completed<br>Feb 2021–Apr 2022</p>
           </figcaption>
         </figure>
 
-        <!-- ✏️ 작품을 추가하려면 위의 <figure class="work"> … </figure> 한 덩어리를 복사해 여기에 붙여 넣으세요. -->
+        <figure class="work">
+          <button class="frame frame--cover" type="button" data-file="images/serial-giihango.jpg" aria-label="크게 보기 / View">
+            <img src="images/serial-giihango.jpg" alt="〈기이한고〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title">〈기이한고〉</p>
+            <p class="work-meta" lang="ko">코믹통 연재, 20부작 미완결<br>2017</p>
+            <p class="work-meta" lang="en">Comictong, 20 episodes, unfinished<br>2017</p>
+          </figcaption>
+        </figure>
 
+        <figure class="work">
+          <button class="frame frame--cover" type="button" data-file="images/serial-annyeongyeobo.jpg" aria-label="크게 보기 / View">
+            <img src="images/serial-annyeongyeobo.jpg" alt="〈안녕여보〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title">〈안녕여보〉</p>
+            <p class="work-meta" lang="ko">SBS 애니갤러리 단편 방영, 2017<br>대학만화애니메이션최강전 우수상, 2016</p>
+            <p class="work-meta" lang="en">Short aired on SBS Ani Gallery, 2017<br>Excellence Award, University Comics &amp; Animation Championship, 2016</p>
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <h3 class="sub-title"><span lang="ko">전시</span><span lang="en">Exhibitions</span></h3>
+      <div class="grid grid--gallery">
+
+        <figure class="work">
+          <button class="frame" type="button" data-file="images/ex-putto-place.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-putto-place.jpg" alt="〈풋토의 자리〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title"><span lang="ko">〈풋토의 자리〉</span><span lang="en">〈풋토의 자리〉 [Putto’s Place]</span></p>
+            <p class="work-meta">B AI SEQUENCE, 2026.09</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <button class="frame" type="button" data-file="images/ex-world.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-world.jpg" alt="〈세계〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title"><span lang="ko">〈세계〉</span><span lang="en">〈세계〉 [World]</span></p>
+            <p class="work-meta" lang="ko">부산대학교 예술대학 예술의 바다 전시회, 2026.09</p>
+            <p class="work-meta" lang="en">Sea of Art exhibition, College of Arts, Pusan National University, Sep 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <button class="frame" type="button" data-file="images/ex-his-name-is-putto.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-his-name-is-putto.jpg" alt="His Name is Putto: Unripe, but Unique" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title">〈His Name is Putto: Unripe, but Unique〉</p>
+            <p class="work-meta" lang="ko">광주 글로벌 대학교 비엔날레, 2026.09</p>
+            <p class="work-meta" lang="en">Gwangju Global University Biennale, Sep 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <button class="frame" type="button" data-file="images/ex-innerbeauty.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-innerbeauty.jpg" alt="〈이너뷰티 클리닉〉 일러스트" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title">〈이너뷰티 클리닉〉</p>
+            <p class="work-meta" lang="ko">2026 천안 K-컬처 박람회, 인도네시아 참여 작가 작품 전시, 2026.09</p>
+            <p class="work-meta" lang="en">2026 Cheonan K-Culture Expo, works by artists from the Indonesia program, Sep 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <button class="frame" type="button" data-file="images/ex-call-him-putto.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-call-him-putto.jpg" alt="Call Him Put-to" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title">〈Call Him Put-to〉</p>
+            <p class="work-meta" lang="ko">한국만화웹툰학회 봄 국제교류전, 2026.05</p>
+            <p class="work-meta" lang="en">COWEKO Spring International Exchange Exhibition, May 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work">
+          <button class="frame" type="button" data-file="images/ex-new-sprout.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-new-sprout.jpg" alt="〈미지의 새싹〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title"><span lang="ko">〈미지의 새싹〉</span><span lang="en">〈미지의 새싹〉 [Unknown Sprout]</span></p>
+            <p class="work-meta" lang="ko">Hi~so AI디자인아트융합컨퍼런스, 2026.03</p>
+            <p class="work-meta" lang="en">Hi~so AI Design–Art Convergence Conference, Mar 2026</p>
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <div class="cols">
+        <div>
+          <h3 class="sub-title"><span lang="ko">일러스트·만화 제작</span><span lang="en">Illustration and comics</span></h3>
+          <ol class="rows">
+            <li><span class="when">2025.12</span><span lang="ko">코믹테크 부활 프로젝트 〈투닝플러스×작가 콜라보〉 참여</span><span lang="en">Comic-tech revival project, Tooning Plus × artist collaboration</span></li>
+            <li><span class="when">2025.12</span><span lang="ko">수영구 문화도시 ‘민락문화캠핑, 골목길주민 북토크’ 일러스트 (4쪽)</span><span lang="en">Illustrations for Suyeong-gu Culture City events, 4 pages</span></li>
+            <li><span class="when">2025.11</span><span lang="ko">수필 〈오미마〉 표지 일러스트와 타이틀</span><span lang="en">Cover illustration and title for the essay book 〈오미마〉</span></li>
+            <li><span class="when">2025.09</span><span lang="ko">부산 웹툰 페스티벌 〈데뷔작/기획작/영화화발표〉 참여</span><span lang="en">Busan Webtoon Festival, debut, planned work, and film adaptation session</span></li>
+            <li><span class="when">2017</span><span lang="ko">수영팔도시장 〈팔도 떡방〉 만화 (4쪽)</span><span lang="en">Comic 〈팔도 떡방〉 for Suyeong Paldo Market, 4 pages</span></li>
+            <li><span class="when">2016</span><span lang="ko">부산 KBS 〈청춘 일러스트〉 삽화</span><span lang="en">Illustrations for KBS Busan program 〈청춘 일러스트〉</span></li>
+            <li><span class="when">2016</span><span lang="ko">부산 콘텐츠코리아랩 〈스토커〉 캐릭터 콘셉트와 만화 (5쪽)</span><span lang="en">Character concept and comic for 〈스토커〉, Content Korea Lab Busan, 5 pages</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="sub-title"><span lang="ko">제작 참여</span><span lang="en">Production credits</span></h3>
+          <ol class="rows">
+            <li><span class="when"><span lang="ko">2026.09–</span><span lang="en">Sep 2026–</span></span><span lang="ko">〈대학원툰〉 채색, 편집</span><span lang="en">〈대학원툰〉, coloring and editing</span></li>
+            <li><span class="when">2018</span><span lang="ko">〈내 남편의 스토커〉 채색</span><span lang="en">〈내 남편의 스토커〉, coloring</span></li>
+            <li><span class="when">2017</span><span lang="ko">탑툰 〈나싸〉 채색, 배경</span><span lang="en">〈나싸〉 (Toptoon), coloring and backgrounds</span></li>
+            <li><span class="when">2016</span><span lang="ko">카카오페이지 〈강철의 열제〉 채색, 편집</span><span lang="en">〈강철의 열제〉 (KakaoPage), coloring and editing</span></li>
+          </ol>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ───────────── 활동 ─────────────
-       ✏️ 활동을 추가하려면 <li class="entry"> … </li> 한 덩어리를 복사해 붙여 넣으세요. 최신 활동이 위로. -->
+  <!-- ═════════ 연구 ═════════ -->
+  <section class="section" id="research" aria-labelledby="h-research">
+    <div class="wrap">
+      <h2 class="section-title" id="h-research"><span lang="ko">연구</span><span lang="en">Research</span></h2>
+      <div class="cols">
+        <div>
+          <h3 class="sub-title"><span lang="ko">관심 주제</span><span lang="en">Interests</span></h3>
+          <dl class="topics">
+            <div>
+              <dt><span lang="ko">연령등급과 독자</span><span lang="en">Age ratings and readers</span></dt>
+              <dd lang="ko">웹툰 플랫폼이 연령등급을 어디에, 어떻게 표시하는지, 그 정보가 실제 독자에게 닿는지를 봅니다.</dd>
+              <dd lang="en">Where and how webtoon platforms display age ratings, and whether that information reaches readers.</dd>
+            </div>
+            <div>
+              <dt><span lang="ko">창작 환경과 기술</span><span lang="en">Tools and the working artist</span></dt>
+              <dd lang="ko">출판만화에서 웹툰으로, 손에서 디지털 도구로 바뀌는 창작 환경이 작가의 작업 방식에 남기는 흔적을 살핍니다.</dd>
+              <dd lang="en">How the shift from print to webtoon, and from hand to digital tools, changes the way artists work.</dd>
+            </div>
+            <div>
+              <dt><span lang="ko">장르 서사와 여성 인물</span><span lang="en">Genre and women characters</span></dt>
+              <dd lang="ko">로맨스판타지의 ‘악녀’처럼, 장르가 여성 인물을 규정하는 방식을 다시 읽습니다.</dd>
+              <dd lang="en">Rereading how genre defines women characters, such as the “villainess” of romance fantasy.</dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <h3 class="sub-title"><span lang="ko">논문과 발표</span><span lang="en">Papers and talks</span></h3>
+          <ol class="rows rows--papers">
+            <li>
+              <span class="when"><span lang="ko">게재 예정</span><span lang="en">In press</span></span>
+              <span>
+                <strong class="paper"><span lang="ko">「15세이용가는 어떻게 전달되는가」</span><span lang="en">[How Is the “15+” Rating Communicated?]</span></strong>
+                <span class="paper-meta" lang="ko">안예리, 윤기헌(교신저자). 『만화애니메이션연구』, 한국만화애니메이션학회.</span>
+                <span class="paper-meta" lang="en">Ahn Yeri and 윤기헌 (corresponding author). <cite>Cartoon and Animation Studies</cite>. In Korean.</span>
+              </span>
+            </li>
+            <li>
+              <span class="when"><span lang="ko">2026 겨울</span><span lang="en">Winter 2026</span></span>
+              <span>
+                <strong class="paper"><span lang="ko">「15세이용가는 어떻게 전달되는가」</span><span lang="en">[How Is the “15+” Rating Communicated?]</span></strong>
+                <span class="paper-meta" lang="ko">한국만화웹툰학회(COWEKO) 겨울 학술대회 발표 예정</span>
+                <span class="paper-meta" lang="en">COWEKO Winter Conference, forthcoming</span>
+              </span>
+            </li>
+            <li>
+              <span class="when">2026.05</span>
+              <span>
+                <strong class="paper"><span lang="ko">〈디지털 창작환경의 역할〉</span><span lang="en">[The Role of the Digital Creative Environment]</span></strong>
+                <span class="paper-meta" lang="ko">한국만화웹툰학회 봄 학술대회 발표</span>
+                <span class="paper-meta" lang="en">COWEKO Spring Conference</span>
+              </span>
+            </li>
+          </ol>
+
+          <h3 class="sub-title"><span lang="ko">학술 활동</span><span lang="en">Academic service</span></h3>
+          <ol class="rows">
+            <li><span class="when"><span lang="ko">2026.04–</span><span lang="en">Apr 2026–</span></span><span lang="ko">BK21 지역 스토리텔링 콘텐츠 디자인 전문인력 양성팀 참여</span><span lang="en">Member, BK21 regional storytelling content design training team</span></li>
+            <li><span class="when"><span lang="ko">2026.03–</span><span lang="en">Mar 2026–</span></span><span lang="ko">한국만화웹툰학회(COWEKO) 학술간사</span><span lang="en">Academic secretary, COWEKO</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ 활동 ═════════ -->
   <section class="section" id="activities" aria-labelledby="h-activities">
-    <h2 class="section-label" id="h-activities"><span lang="ko">활동</span><span lang="en">Activities</span></h2>
-    <div class="section-body">
-      <ol class="entries">
-
-        <li class="entry">
-          <p class="entry-when"><mark class="fill">[날짜]</mark></p>
-          <div class="entry-body">
-            <p class="entry-kind"><span lang="ko">강의</span><span lang="en">Talk</span></p>
-            <h3 class="entry-title"><span lang="ko">라스타, 그녀는 악녀인가?</span><span lang="en">[Rashta: Is She a Villainess?]</span></h3>
-            <p class="entry-meta" lang="ko">&lt;악녀 전성시대&gt; 강의 대담. 『재혼 황후』의 라스타를 다시 읽습니다. <mark class="fill">[장소]</mark></p>
-            <p class="entry-meta" lang="en">Dialogue in the lecture series [The Golden Age of Villainesses], rereading Rashta from <cite>The Remarried Empress</cite>. <mark class="fill">[Venue]</mark></p>
-          </div>
-        </li>
-
-        <li class="entry">
-          <p class="entry-when">2026.08</p>
-          <div class="entry-body">
-            <p class="entry-kind"><span lang="ko">인터뷰</span><span lang="en">Interview</span></p>
-            <h3 class="entry-title"><span lang="ko">『장례식 케이크 전문점 연옥당』 산호 작가 인터뷰</span><span lang="en">Interview with Sanho, author of <cite>Purgatory Funeral Cakes</cite></span></h3>
-            <p class="entry-meta" lang="ko">만화규장각. 2026년 아이스너상 수상작의 산호 작가를 인터뷰했습니다. 기획과 진행, 원고 정리를 맡았습니다.</p>
-            <p class="entry-meta" lang="en">For Manhwa Gyujanggak. An interview with Sanho, whose book won a 2026 Eisner Award; I planned, conducted, and edited it.</p>
-            <!-- ✏️ 인터뷰가 실린 주소가 있으면 아래 줄의 주소를 바꾸고 앞뒤의 주석 표시(<!- - 와 - ->)를 지우세요.
-            <p class="entry-link"><a href="https://여기에-주소"><span lang="ko">인터뷰 읽기</span><span lang="en">Read the interview</span></a></p>
-            -->
-          </div>
-        </li>
-
-        <li class="entry">
-          <p class="entry-when">2026</p>
-          <div class="entry-body">
-            <p class="entry-kind"><span lang="ko">기고</span><span lang="en">Writing</span></p>
-            <h3 class="entry-title"><span lang="ko">웹툰, 인도네시아를 그리다</span><span lang="en">[Webtoon, Drawing Indonesia]</span></h3>
-            <p class="entry-meta" lang="ko">인도네시아 교육생들과 함께한 나흘의 현지화 교육기. 웹툰로드 현지 교육을 기록한 기획기사입니다. <mark class="fill">[게재 매체]</mark></p>
-            <p class="entry-meta" lang="en">A feature report on four days of localized webtoon training with Indonesian students during Webtoon Road. <mark class="fill">[Publication]</mark></p>
-          </div>
-        </li>
-
-        <li class="entry">
-          <p class="entry-when">2026.07</p>
-          <div class="entry-body">
-            <p class="entry-kind"><span lang="ko">교육</span><span lang="en">Teaching</span></p>
-            <h3 class="entry-title"><span lang="ko">웹툰로드 인 인도네시아, 교육1팀 팀장</span><span lang="en">Webtoon Road in Indonesia, Team Leader of Education Team 1</span></h3>
-            <p class="entry-meta" lang="ko">2026 청년 K-컬처 글로벌 프론티어. 자카르타 키사이 스튜디오에서 웹툰작가를 꿈꾸는 인도네시아 교육생 5명과 나흘간 기초 웹툰 교육을 진행했습니다. 1:1 멘토링과 단계별 제작 특강으로 각자 4컷 웹툰을 완성했습니다.</p>
-            <p class="entry-meta" lang="en">2026 Youth K-Culture Global Frontier program. Over four days at Kisai Studio in Jakarta, I led foundational webtoon training for five aspiring Indonesian artists, combining one-on-one mentoring with step-by-step production lectures; each student completed a four-panel webtoon.</p>
-          </div>
-        </li>
-
-      </ol>
+    <div class="wrap">
+      <h2 class="section-title" id="h-activities"><span lang="ko">활동</span><span lang="en">Activities</span></h2>
+      <div class="cols">
+        <div>
+          <h3 class="sub-title"><span lang="ko">교육</span><span lang="en">Teaching</span></h3>
+          <ol class="rows">
+            <li><span class="when">2026.07</span><span lang="ko">청년 K-컬처 글로벌 프런티어 ‘웹툰로드 인도네시아’ 웹툰교육1팀 팀장. 자카르타에서 인도네시아 예비 웹툰작가 대상 기초 웹툰 교육</span><span lang="en">Team leader, Webtoon Education Team 1, Webtoon Road Indonesia (Youth K-Culture Global Frontier). Foundational webtoon training for aspiring artists in Jakarta</span></li>
+            <li><span class="when">2026.05</span><span lang="ko">부산대학교 특강 〈작품 기획서 작성법〉</span><span lang="en">Guest lecture, Pusan National University: [How to Write a Project Proposal]</span></li>
+            <li><span class="when">2011</span><span lang="ko">대구 리얼모션 입시만화학원 강사</span><span lang="en">Instructor, Real Motion comics academy, Daegu</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="sub-title"><span lang="ko">기고</span><span lang="en">Writing</span></h3>
+          <ol class="rows">
+            <li><span class="when">2026.08</span><span lang="ko">만화규장각 인터뷰 「산호 작가와 〈장례식 케이크 전문점 연옥당〉 이야기」</span><span lang="en">Interview for Manhwa Gyujanggak: Sanho and <cite>Purgatory Funeral Cakes</cite></span></li>
+            <li><span class="when">2026.08</span><span lang="ko">기획기사 「[글로벌 웹툰 교육 르포01] 웹툰이라는 공통 언어로 소통한 인도네시아에서의 열흘」</span><span lang="en">Feature: [Global Webtoon Education Report 01: Ten Days in Indonesia, Speaking the Common Language of Webtoons]</span></li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ───────────── 이력 ───────────── -->
+  <!-- ═════════ 이력 ═════════ -->
   <section class="section" id="cv" aria-labelledby="h-cv">
-    <h2 class="section-label" id="h-cv"><span lang="ko">이력</span><span lang="en">CV</span></h2>
-    <div class="section-body">
-
-      <h3 class="group-heading"><span lang="ko">학력</span><span lang="en">Education</span></h3>
-      <ol class="entries">
-        <li class="entry">
-          <p class="entry-when"><span lang="ko">2027.08 예정</span><span lang="en">Exp. Aug 2027</span></p>
-          <div class="entry-body">
-            <p class="entry-line" lang="ko">부산대학교 대학원 디자인학과 석사과정</p>
-            <p class="entry-line" lang="en">MA, Department of Design, Pusan National University</p>
-          </div>
-        </li>
-        <li class="entry">
-          <p class="entry-when"><mark class="fill">[연도]</mark></p>
-          <div class="entry-body">
-            <p class="entry-line"><mark class="fill">[학부 학교·전공]</mark></p>
-          </div>
-        </li>
-      </ol>
-
-      <h3 class="group-heading"><span lang="ko">수상</span><span lang="en">Awards</span></h3>
-      <ol class="entries">
-        <li class="entry">
-          <p class="entry-when"><mark class="fill">[연도]</mark></p>
-          <div class="entry-body">
-            <p class="entry-line"><mark class="fill">[수상 내역]</mark></p>
-          </div>
-        </li>
-      </ol>
-
-      <!-- ✏️ 이력서 PDF를 올렸다면(예: cv.pdf), 아래 줄 앞뒤의 주석 표시를 지우세요.
-      <p class="cv-file"><a href="cv.pdf"><span lang="ko">이력서 PDF 내려받기</span><span lang="en">Download CV (PDF)</span></a></p>
-      -->
+    <div class="wrap">
+      <h2 class="section-title" id="h-cv"><span lang="ko">이력</span><span lang="en">CV</span></h2>
+      <div class="cols">
+        <div>
+          <h3 class="sub-title"><span lang="ko">학력</span><span lang="en">Education</span></h3>
+          <ol class="rows">
+            <li><span class="when"><span lang="ko">2025.09–</span><span lang="en">Sep 2025–</span></span><span lang="ko">부산대학교 대학원 디자인학과 석사과정 (2027.08 졸업 예정)</span><span lang="en">MA, Department of Design, Pusan National University (expected Aug 2027)</span></li>
+            <li><span class="when"><span lang="ko">2010.03</span><span lang="en">Mar 2010</span></span><span lang="ko">부산대학교 디자인학과 애니메이션전공 입학</span><span lang="en">Entered Pusan National University, Department of Design (Animation)</span></li>
+            <li><span class="when"><span lang="ko">2010.02</span><span lang="en">Feb 2010</span></span><span lang="ko">경북예술고등학교 애니메이션 전공 졸업</span><span lang="en">Graduated, Gyeongbuk Arts High School (Animation)</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="sub-title"><span lang="ko">수상</span><span lang="en">Awards</span></h3>
+          <ol class="rows">
+            <li><span class="when">2016</span><span lang="ko">대학만화애니메이션최강전 우수상 〈안녕여보〉</span><span lang="en">Excellence Award, University Comics &amp; Animation Championship, 〈안녕여보〉</span></li>
+            <li><span class="when">2013</span><span lang="ko">공감카툰 문화관광부 입선</span><span lang="en">Selected, Gonggam Cartoon contest (Ministry of Culture)</span></li>
+            <li><span class="when">2009</span><span lang="ko">SICAF 국제디지털만화공모전 카툰 부문 기술상</span><span lang="en">Technical Award, cartoon category, SICAF International Digital Comics Competition</span></li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ───────────── 연락 ───────────── -->
-  <section class="section" id="contact" aria-labelledby="h-contact">
-    <h2 class="section-label" id="h-contact"><span lang="ko">연락</span><span lang="en">Contact</span></h2>
-    <div class="section-body">
-      <p class="contact-lead" lang="ko">연구 협업, 강의, 원고 의뢰는 메일로 연락 주세요.</p>
-      <p class="contact-lead" lang="en">For research collaboration, teaching, or writing, please get in touch by email.</p>
-      <!-- ✏️ 이메일: mailto: 뒤와 화면에 보이는 글자, 두 군데를 모두 바꾸세요. -->
+  <!-- ═════════ 연락 ═════════ -->
+  <section class="contact" id="contact" aria-labelledby="h-contact">
+    <div class="wrap">
+      <h2 class="section-title" id="h-contact"><span lang="ko">연락</span><span lang="en">Contact</span></h2>
+      <p class="contact-lead" lang="ko">연재, 일러스트, 강의, 연구 협업 제안은 메일로 보내 주세요.</p>
+      <p class="contact-lead" lang="en">For serials, illustration, teaching, or research collaboration, please write to me.</p>
       <p><a class="mail" href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a></p>
     </div>
   </section>
@@ -291,9 +351,18 @@
 </main>
 
 <footer class="colophon">
-  <p>© 2026 <span lang="ko">안예리</span><span lang="en">Yeri Ahn</span></p>
-  <p><span lang="ko">마지막 수정 2026년 11월</span><span lang="en">Last updated November 2026</span></p>
+  <div class="wrap">
+    <p>© 2026 <span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></p>
+    <p><span lang="ko">마지막 수정 2026년 11월</span><span lang="en">Last updated November 2026</span></p>
+  </div>
 </footer>
+
+<!-- 그림 크게 보기 -->
+<dialog class="viewer" id="viewer" aria-label="Image viewer">
+  <button class="viewer-close" type="button"><span lang="ko">닫기</span><span lang="en">Close</span></button>
+  <img alt="">
+  <div class="viewer-caption"></div>
+</dialog>
 
 </body>
 </html>
