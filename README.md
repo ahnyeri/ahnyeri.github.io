@@ -1,16 +1,95 @@
-## Hi there 👋
+# 안예리 홈페이지
 
-<!--
-**ahnyeri/ahnyeri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+웹툰 연구와 만화 창작을 소개하는 개인 홈페이지입니다. GitHub Pages로 무료로 운영합니다.
 
-Here are some ideas to get you started:
+## 들어 있는 파일
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 파일 | 하는 일 |
+|---|---|
+| `index.html` | 홈페이지 내용 전부. 글을 고칠 때는 이 파일만 열면 됩니다. |
+| `style.css` | 색과 글꼴, 배치. 맨 위 `:root` 부분의 색 값만 바꿔도 전체 분위기가 바뀝니다. |
+| `script.js` | 한국어/English 전환 기능. 고칠 필요 없습니다. |
+| `favicon.svg` | 브라우저 탭에 보이는 낙관 아이콘 |
+| `images/` | 작품 이미지 폴더 |
+
+---
+
+## 처음 올리기 (한 번만)
+
+### 1. GitHub 가입
+1. [github.com](https://github.com)에 접속해 **Sign up**을 누릅니다.
+2. 이메일, 비밀번호, **Username(사용자 이름)** 을 정하고 이메일 인증을 마칩니다.
+   - 사용자 이름이 홈페이지 주소가 됩니다. 예: `yeri-ahn` → `https://yeri-ahn.github.io`
+   - 영문 소문자, 숫자, 하이픈(-)만 쓰는 것을 권합니다. 나중에 바꾸면 주소도 바뀝니다.
+
+### 2. 저장소(repository) 만들기
+1. 오른쪽 위 **+** 버튼 → **New repository**
+2. **Repository name**에 `사용자이름.github.io`를 정확히 입력합니다. (예: `yeri-ahn.github.io`)
+3. 공개 범위는 **Public**으로 둡니다. 무료 계정은 공개 저장소에서만 홈페이지를 만들 수 있습니다.
+4. **Add README**를 켭니다(On).
+5. **Create repository**를 누릅니다.
+
+### 3. 파일 올리기
+1. 받은 zip 파일의 압축을 풉니다.
+2. 방금 만든 저장소 화면에서 **Add file** → **Upload files**
+3. 압축을 푼 폴더 **안의** 파일과 `images` 폴더를 모두 선택해 끌어다 놓습니다.
+   (폴더째가 아니라 `index.html`이 맨 위에 오도록 올려야 합니다.)
+4. 아래쪽 **Commit changes**를 누릅니다. 기존 README.md는 이 파일로 바뀝니다.
+
+### 4. 홈페이지 켜기
+1. 저장소 위쪽 **Settings** → 왼쪽 메뉴의 **Pages**
+2. **Build and deployment**에서 **Source**를 **Deploy from a branch**로 둡니다.
+3. **Branch**에서 `main`, 폴더는 `/ (root)`를 고르고, **Save** 버튼이 있으면 누릅니다.
+4. 몇 분(최대 10분쯤) 기다린 뒤 `https://사용자이름.github.io`에 접속합니다.
+   같은 Pages 화면 위쪽에 사이트 주소가 나타나면 완료입니다.
+
+> 해외 편집자·심사자에게는 주소 끝에 `?lang=en`을 붙여 보내면 영어로 바로 열립니다.
+> 예: `https://yeri-ahn.github.io/?lang=en`
+
+---
+
+## 고치는 법
+
+### 글 고치기
+1. 저장소에서 `index.html`을 누릅니다.
+2. 오른쪽 위 **연필 아이콘(Edit)** 을 누릅니다.
+3. 고칠 글자를 찾아 바꿉니다. 브라우저의 찾기(⌘F / Ctrl+F)로 `[학과명]` 같은 글자를 찾으면 빠릅니다.
+4. **Commit changes**를 누르면 몇 분 뒤 홈페이지에 반영됩니다.
+
+- 한 항목은 늘 **한국어 줄**(`lang="ko"`)과 **영어 줄**(`lang="en"`)이 짝을 이룹니다. 둘 다 고쳐 주세요.
+- 논문·활동·작품을 추가할 때는 파일 안의 `✏️` 표시 안내를 따라, 기존 덩어리를 통째로 복사해 붙여 넣고 글자만 바꾸면 됩니다.
+- 빈칸을 채운 뒤에는 `<mark class="fill">`와 `</mark>` 태그를 지우면 빨간 점선 표시가 사라집니다.
+
+### 작품 이미지 넣기
+`images` 폴더에 들어가 **Add file → Upload files**로 아래 **이름 그대로** 올리면 자동으로 바뀝니다.
+
+- `connected.jpg` (정사각형 권장)
+- `tomato-series.jpg` (세로 4:5 권장)
+
+긴 변 2000px 이하, 한 장 1MB 안팎으로 줄여 올리면 빨리 열립니다.
+
+### 이력서 PDF 붙이기
+`cv.pdf`라는 이름으로 올린 뒤, `index.html`의 이력 부분에 있는 안내대로 주석 표시를 지우면 내려받기 링크가 생깁니다.
+
+---
+
+## 올리기 전에 채우거나 확인할 것
+
+**빨간 점선 빈칸**
+- [ ] 학과명 (소개, 이력: 한국어·영어 각 2곳)
+- [ ] 이메일 주소 (`mailto:` 뒤와 화면 글자 두 곳)
+- [ ] 공동저자 윤기헌 선생님 영문 표기
+- [ ] 「라스타, 그녀는 악녀인가?」 강의 날짜와 장소
+- [ ] 「웹툰, 인도네시아를 그리다」 게재 매체
+- [ ] 학부 학력, 수상 내역
+
+**사실 확인**
+- [ ] 영문 이름 표기 `Yeri Ahn`이 맞는지
+- [ ] 대괄호 `[ ]` 안 영문 제목은 임시 번역입니다. 공식 영문 제목이 있으면 바꿔 주세요.
+- [ ] 15세이용가 논문: 저자 순서, 게재 예정 상태. 권호가 나오면 추가
+- [ ] COWEKO 겨울 학술대회 발표 확정 여부와 날짜
+- [ ] 산호 작가 인터뷰: 실제 게재 날짜와 링크 (지금은 원고 완성 시점인 2026.08)
+- [ ] 영문 표기: Kisai Studio, Manhwa Gyujanggak, 프로그램 영문명
+- [ ] 소개 문단과 '연구' 세 항목은 초안입니다. 진행 중인 연구가 드러나도 괜찮은지 확인
+
+> 이 저장소는 누구나 볼 수 있습니다. 논문 초안이나 설문 원자료 같은 파일은 올리지 마세요.
