@@ -4,14 +4,16 @@
    ========================================================== */
 
 :root {
-  --bg: #EEF3EF;          /* 바탕: 옅은 민트빛 흰색 */
-  --mint: #D3E5D8;        /* 그림 자리 바탕 */
-  --sage: #A9C6B1;        /* 세이지 그린 */
-  --wine: #8A2228;        /* 와인 레드: 이름·제목 */
-  --ink: #2A2627;         /* 본문 글자 */
-  --muted: #5B6A61;       /* 보조 글자 */
-  --line: #C9D8CE;        /* 구분선 */
-  --on-wine: #F4ECE6;     /* 와인 바탕 위 글자 */
+  --bg: #FFFFFF;          /* 바탕: 흰색 (그림이 가장 잘 보이는 바탕) */
+  --tint: #F5F5F3;        /* 정보 구역 바탕: 아주 옅은 회색 */
+  --panel: #EDEDEA;       /* 그림 자리 바탕 */
+  --ink: #1A1A1A;         /* 본문·제목 글자 */
+  --muted: #666663;       /* 보조 글자 */
+  --line: #E3E3DF;        /* 구분선 */
+  --wine: #8A2228;        /* 포인트 색: 버튼·선택 표시에만 */
+  --on-wine: #FFFFFF;     /* 포인트 색 위 글자 */
+  --dark: #1A1A1A;        /* 연락 구역 바탕 */
+  --on-dark: #F2F2F0;     /* 어두운 바탕 위 글자 */
 
   --sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
           "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
@@ -55,7 +57,7 @@ a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
-  text-decoration-color: var(--sage);
+  text-decoration-color: #BDBDB8;
 }
 a:hover { text-decoration-color: currentColor; }
 
@@ -104,7 +106,7 @@ a:hover { text-decoration-color: currentColor; }
   font-weight: 800;
   font-size: 1.1rem;
   letter-spacing: -0.02em;
-  color: var(--wine);
+  color: var(--ink);
   text-decoration: none;
   white-space: nowrap;
 }
@@ -153,7 +155,7 @@ a:hover { text-decoration-color: currentColor; }
   font-size: clamp(3.75rem, 9vw, 7.5rem);
   line-height: 0.95;
   letter-spacing: -0.035em;
-  color: var(--wine);
+  color: var(--ink);
 }
 
 .hero-statement {
@@ -202,7 +204,7 @@ a:hover { text-decoration-color: currentColor; }
   border: 0;
   border-radius: 4px;
   overflow: hidden;
-  background: var(--mint);
+  background: var(--panel);
   aspect-ratio: 1 / 1;
   cursor: zoom-in;
 }
@@ -232,15 +234,16 @@ a:hover { text-decoration-color: currentColor; }
 /* ---------- 섹션 ---------- */
 .section {
   padding: clamp(4rem, 9vh, 6.5rem) 0;
-  border-top: 1px solid var(--line);
 }
+#works { border-top: 1px solid var(--line); }
+#research, #cv { background: var(--tint); }
 
 .section-title {
   font-weight: 800;
   font-size: clamp(2.25rem, 4.5vw, 3.25rem);
   line-height: 1.1;
   letter-spacing: -0.04em;
-  color: var(--wine);
+  color: var(--ink);
   margin-bottom: 2.75rem;
 }
 
@@ -296,22 +299,22 @@ a:hover { text-decoration-color: currentColor; }
 /* ---------- 연락 ---------- */
 .contact {
   padding: clamp(4.5rem, 10vh, 7rem) 0;
-  background: var(--wine);
-  color: var(--on-wine);
+  background: var(--dark);
+  color: var(--on-dark);
 }
-.contact .section-title { color: var(--on-wine); margin-bottom: 1.5rem; }
+.contact .section-title { color: var(--on-dark); margin-bottom: 1.5rem; }
 .contact-lead { font-size: 1.15rem; margin-bottom: 1.5rem; opacity: 0.9; }
 .mail {
   font-weight: 700;
   font-size: clamp(1.5rem, 3.5vw, 2.5rem);
   letter-spacing: -0.02em;
-  text-decoration-color: rgba(244, 236, 230, 0.45);
+  text-decoration-color: rgba(242, 242, 240, 0.4);
 }
-.mail:hover { text-decoration-color: var(--on-wine); }
+.mail:hover { text-decoration-color: var(--on-dark); }
 
 .colophon {
-  background: var(--wine);
-  color: rgba(244, 236, 230, 0.7);
+  background: var(--dark);
+  color: rgba(242, 242, 240, 0.6);
   font-size: 0.85rem;
 }
 .colophon .wrap {
@@ -320,7 +323,7 @@ a:hover { text-decoration-color: currentColor; }
   gap: 1rem;
   padding-top: 1.5rem;
   padding-bottom: 2rem;
-  border-top: 1px solid rgba(244, 236, 230, 0.2);
+  border-top: 1px solid rgba(242, 242, 240, 0.15);
 }
 
 /* ---------- 크게 보기 ---------- */
@@ -330,10 +333,10 @@ a:hover { text-decoration-color: currentColor; }
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--on-wine);
+  color: var(--on-dark);
   overflow: visible;
 }
-.viewer::backdrop { background: rgba(24, 20, 21, 0.88); }
+.viewer::backdrop { background: rgba(20, 20, 20, 0.9); }
 .viewer img {
   display: block;
   max-width: 100%;
@@ -342,13 +345,13 @@ a:hover { text-decoration-color: currentColor; }
   border-radius: 4px;
 }
 .viewer-caption { margin-top: 0.9rem; text-align: center; font-size: 0.95rem; }
-.viewer-caption .work-meta { color: rgba(244, 236, 230, 0.75); }
+.viewer-caption .work-meta { color: rgba(242, 242, 240, 0.75); }
 .viewer-close {
   position: absolute;
   top: -2.5rem;
   right: 0;
   font: 600 0.9rem var(--sans);
-  color: var(--on-wine);
+  color: var(--on-dark);
   background: none;
   border: 0;
   cursor: pointer;
