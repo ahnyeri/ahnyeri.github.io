@@ -3,8 +3,8 @@
   var root = document.documentElement;
   var KEY = 'yeri-lang';
   var TITLES = {
-    ko: '안예리 | 웹툰 작가, 연구자',
-    en: 'Ahn Yeri | Webtoon artist and researcher'
+    ko: 'Art You Read | 안예리',
+    en: 'Art You Read | Ahn Yeri'
   };
   var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-set-lang]'));
 

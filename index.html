@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>안예리 | 웹툰 작가, 연구자</title>
+  <title>Art You Read | 안예리</title>
   <meta name="description" content="웹툰 작가이자 연구자 안예리의 작업과 연구. Ahn Yeri, webtoon artist and researcher.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="안예리 | Ahn Yeri">
+  <meta property="og:title" content="Art You Read | 안예리 Ahn Yeri">
   <meta property="og:description" content="웹툰이 만들어지고 읽히는 조건을 연구하고, 직접 그립니다.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -22,6 +22,9 @@
     })();
   </script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -32,13 +35,13 @@
 
 <header class="masthead">
   <div class="masthead-inner">
-    <a class="brand" href="#top"><span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></a>
+    <a class="brand" href="#top" aria-label="AYR, Ahn Yeri">AYR</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#works"><span lang="ko">작업</span><span lang="en">Works</span></a>
-      <a href="#research"><span lang="ko">연구</span><span lang="en">Research</span></a>
-      <a href="#activities"><span lang="ko">활동</span><span lang="en">Activities</span></a>
-      <a href="#cv"><span lang="ko">이력</span><span lang="en">CV</span></a>
-      <a href="#contact"><span lang="ko">연락</span><span lang="en">Contact</span></a>
+      <a href="#works">Works</a>
+      <a href="#research">Research</a>
+      <a href="#activities">Activities</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
     </nav>
     <div class="lang-switch" role="group" aria-label="Language">
       <button type="button" data-set-lang="ko" aria-pressed="true">KO</button>
@@ -53,14 +56,15 @@
        ✏️ 대표 그림: images/hero.jpg 로 올리면 자동으로 바뀝니다. (세로 4:5 권장) -->
   <section class="hero wrap" id="top">
     <div class="hero-text">
-      <p class="hero-role"><span lang="ko">웹툰 작가이자 연구자</span><span lang="en">Webtoon artist and researcher</span></p>
-      <h1 class="hero-name"><span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></h1>
-      <p class="hero-statement">
-        <span lang="ko">웹툰이 만들어지고 읽히는 조건을 연구하고, 직접 그립니다.</span>
-        <span lang="en">I study how webtoons are made and read, and I draw them myself.</span>
+      <p class="hero-role"><span lang="ko">웹툰 작가·연구자 안예리</span><span lang="en">Ahn Yeri, webtoon artist and researcher</span></p>
+      <!-- ✏️ 타이틀: 세 단어의 첫 글자 A·Y·R = Ahn Yeri -->
+      <h1 class="hero-title">Art You Read</h1>
+      <p class="hero-sub">
+        <span lang="ko">읽는 그림을 그리고, 그 그림이 읽히는 방식을 연구합니다.</span>
+        <span lang="en">Webtoons are art you read. I draw them, and I study how they are read.</span>
       </p>
       <p class="hero-intro" lang="ko">부산대학교 대학원 디자인학과 석사과정. 〈사랑은 비를 타고〉(네이버시리즈), 〈이너뷰티 클리닉〉(케이툰·블라이스)을 연재했고, 지금은 웹툰 플랫폼의 연령등급과 창작 환경을 연구합니다.</p>
-      <p class="hero-intro" lang="en">MA student, Department of Design, Pusan National University. I have serialized webtoons including 〈사랑은 비를 타고〉 (Naver Series) and 〈이너뷰티 클리닉〉 (KTOON, Blice), and now research age ratings on webtoon platforms and the conditions of creative work.</p>
+      <p class="hero-intro" lang="en">MA student, Department of Design, Pusan National University. I have serialized webtoons including 〈Rising in the Rain〉 (Naver Series) and 〈Inner Beauty Clinic〉 (Blice), and now research age ratings on webtoon platforms and the conditions of creative work.</p>
       <p class="hero-actions">
         <a class="btn" href="#works"><span lang="ko">작업 보기</span><span lang="en">See works</span></a>
         <a class="link" href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a>
@@ -78,7 +82,7 @@
        ✏️ 작품을 추가하려면 <figure class="work"> … </figure> 한 덩어리를 복사해 붙여 넣으세요. -->
   <section class="section" id="works" aria-labelledby="h-works">
     <div class="wrap">
-      <h2 class="section-title" id="h-works"><span lang="ko">작업</span><span lang="en">Works</span></h2>
+      <h2 class="section-title" id="h-works">Works</h2>
 
       <h3 class="sub-title"><span lang="ko">연재</span><span lang="en">Serials</span></h3>
       <div class="grid grid--serial">
@@ -88,7 +92,7 @@
             <img src="images/serial-innerbeauty.jpg" alt="〈이너뷰티 클리닉〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
           </button>
           <figcaption>
-            <p class="work-title">〈이너뷰티 클리닉〉</p>
+            <p class="work-title"><span lang="ko">〈이너뷰티 클리닉〉</span><span lang="en">〈Inner Beauty Clinic〉</span></p>
             <p class="work-meta" lang="ko">케이툰·블라이스 연재, 20부작 완결<br>2024.05–2024.08</p>
             <p class="work-meta" lang="en">KTOON and Blice, 20 episodes, completed<br>May–Aug 2024</p>
           </figcaption>
@@ -99,7 +103,7 @@
             <img src="images/serial-loverain.jpg" alt="〈사랑은 비를 타고〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
           </button>
           <figcaption>
-            <p class="work-title">〈사랑은 비를 타고〉</p>
+            <p class="work-title"><span lang="ko">〈사랑은 비를 타고〉</span><span lang="en">〈Rising in the Rain〉</span></p>
             <p class="work-meta" lang="ko">네이버시리즈 연재, 52부작 완결<br>2021.02–2022.04</p>
             <p class="work-meta" lang="en">Naver Series, 52 episodes, completed<br>Feb 2021–Apr 2022</p>
           </figcaption>
@@ -169,7 +173,7 @@
             <img src="images/ex-innerbeauty.jpg" alt="〈이너뷰티 클리닉〉 일러스트" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
           </button>
           <figcaption>
-            <p class="work-title">〈이너뷰티 클리닉〉</p>
+            <p class="work-title"><span lang="ko">〈이너뷰티 클리닉〉</span><span lang="en">〈Inner Beauty Clinic〉</span></p>
             <p class="work-meta" lang="ko">2026 천안 K-컬처 박람회, 인도네시아 참여 작가 작품 전시, 2026.09</p>
             <p class="work-meta" lang="en">2026 Cheonan K-Culture Expo, works by artists from the Indonesia program, Sep 2026</p>
           </figcaption>
@@ -228,7 +232,7 @@
   <!-- ═════════ 연구 ═════════ -->
   <section class="section" id="research" aria-labelledby="h-research">
     <div class="wrap">
-      <h2 class="section-title" id="h-research"><span lang="ko">연구</span><span lang="en">Research</span></h2>
+      <h2 class="section-title" id="h-research">Research</h2>
       <div class="cols">
         <div>
           <h3 class="sub-title"><span lang="ko">관심 주제</span><span lang="en">Interests</span></h3>
@@ -292,7 +296,7 @@
   <!-- ═════════ 활동 ═════════ -->
   <section class="section" id="activities" aria-labelledby="h-activities">
     <div class="wrap">
-      <h2 class="section-title" id="h-activities"><span lang="ko">활동</span><span lang="en">Activities</span></h2>
+      <h2 class="section-title" id="h-activities">Activities</h2>
       <div class="cols">
         <div>
           <h3 class="sub-title"><span lang="ko">교육</span><span lang="en">Teaching</span></h3>
@@ -316,7 +320,7 @@
   <!-- ═════════ 이력 ═════════ -->
   <section class="section" id="cv" aria-labelledby="h-cv">
     <div class="wrap">
-      <h2 class="section-title" id="h-cv"><span lang="ko">이력</span><span lang="en">CV</span></h2>
+      <h2 class="section-title" id="h-cv">CV</h2>
       <div class="cols">
         <div>
           <h3 class="sub-title"><span lang="ko">학력</span><span lang="en">Education</span></h3>
@@ -341,7 +345,7 @@
   <!-- ═════════ 연락 ═════════ -->
   <section class="contact" id="contact" aria-labelledby="h-contact">
     <div class="wrap">
-      <h2 class="section-title" id="h-contact"><span lang="ko">연락</span><span lang="en">Contact</span></h2>
+      <h2 class="section-title" id="h-contact">Contact</h2>
       <p class="contact-lead" lang="ko">연재, 일러스트, 강의, 연구 협업 제안은 메일로 보내 주세요.</p>
       <p class="contact-lead" lang="en">For serials, illustration, teaching, or research collaboration, please write to me.</p>
       <p><a class="mail" href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a></p>
