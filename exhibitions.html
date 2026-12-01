@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-title-ko="Exhibitions | 안예리" data-title-en="Exhibitions | Ahn Yeri">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exhibitions | 안예리</title>
+  <meta name="description" content="안예리의 전시 작품. Exhibited works by Ahn Yeri.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Exhibitions | 안예리 Ahn Yeri">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <script>
+    (function () {
+      var l = null;
+      try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+      if (l !== 'ko' && l !== 'en') { try { l = localStorage.getItem('yeri-lang'); } catch (e) {} }
+      if (l !== 'ko' && l !== 'en') { l = /^ko\b/i.test(navigator.language || 'ko') ? 'ko' : 'en'; }
+      document.documentElement.setAttribute('data-lang', l);
+      document.documentElement.lang = l;
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="script.js?v=5" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main"><span lang="ko">본문으로 건너뛰기</span><span lang="en">Skip to content</span></a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="AYR, Ahn Yeri" width="366" height="377"></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html#works">Works</a>
+      <a href="index.html#research">Research</a>
+      <a href="index.html#activities">Activities</a>
+      <a href="index.html#cv">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ═════════ 전시 그림 ═════════
+       ✏️ 그림 넣는 법: 각 칸의 data-file 에 적힌 이름 그대로 images 폴더에 올리면 자동으로 바뀝니다.
+       ✏️ 작품을 추가하려면 <figure class="work" id="…"> … </figure> 한 덩어리를 복사해 붙여 넣고,
+          index.html 전시 목록에도 같은 id 로 링크(exhibitions.html#id)를 걸어 주세요. -->
+  <section class="section section--page" aria-labelledby="h-exhibitions">
+    <div class="wrap">
+      <p class="back"><a href="index.html#works"><span lang="ko">Works로 돌아가기</span><span lang="en">Back to Works</span></a></p>
+      <h1 class="section-title" id="h-exhibitions">Exhibitions</h1>
+      <p class="page-lead"><span lang="ko">그림을 누르면 크게 볼 수 있습니다.</span><span lang="en">Select an image to see it larger.</span></p>
+
+      <div class="gallery">
+
+        <figure class="work" id="putto-place">
+          <button class="frame frame--art" type="button" data-file="images/ex-putto-place.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-putto-place.jpg" alt="〈풋토의 자리〉 / Putto’s Place" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title"><span lang="ko">〈풋토의 자리〉</span><span lang="en">〈Putto’s Place〉</span></p>
+            <p class="work-meta">B AI SEQUENCE, 2026.09</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work" id="world">
+          <button class="frame frame--art" type="button" data-file="images/ex-world.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-world.jpg" alt="〈세계〉 / World" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title"><span lang="ko">〈세계〉</span><span lang="en">〈World〉</span></p>
+            <p class="work-meta" lang="ko">부산대학교 예술대학 예술의 바다 전시회, 2026.09</p>
+            <p class="work-meta" lang="en">Sea of Art exhibition, College of Arts, Pusan National University, Sep 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work" id="his-name-is-putto">
+          <button class="frame frame--art" type="button" data-file="images/ex-his-name-is-putto.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-his-name-is-putto.jpg" alt="His Name is Putto: Unripe, but Unique" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title">〈His Name is Putto: Unripe, but Unique〉</p>
+            <p class="work-meta" lang="ko">광주 글로벌 대학교 비엔날레, 2026.09</p>
+            <p class="work-meta" lang="en">Gwangju Global University Biennale, Sep 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work" id="inner-beauty-clinic">
+          <button class="frame frame--art" type="button" data-file="images/ex-innerbeauty.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-innerbeauty.jpg" alt="〈이너뷰티 클리닉〉 / Inner Beauty Clinic" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title"><span lang="ko">〈이너뷰티 클리닉〉</span><span lang="en">〈Inner Beauty Clinic〉</span></p>
+            <p class="work-meta" lang="ko">2026 천안 K-컬처 박람회, 인도네시아 참여 작가 작품 전시, 2026.09</p>
+            <p class="work-meta" lang="en">2026 Cheonan K-Culture Expo, works by artists from the Indonesia program, Sep 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work" id="call-him-putto">
+          <button class="frame frame--art" type="button" data-file="images/ex-call-him-putto.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-call-him-putto.jpg" alt="Call Him Put-to" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title">〈Call Him Put-to〉</p>
+            <p class="work-meta" lang="ko">한국만화웹툰학회 봄 국제교류전, 2026.05</p>
+            <p class="work-meta" lang="en">COWEKO Spring International Exchange Exhibition, May 2026</p>
+          </figcaption>
+        </figure>
+
+        <figure class="work" id="unknown-sprout">
+          <button class="frame frame--art" type="button" data-file="images/ex-new-sprout.jpg" aria-label="크게 보기 / View">
+            <img src="images/ex-new-sprout.jpg" alt="〈미지의 새싹〉 / Unknown Sprout" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+          <figcaption>
+            <p class="work-title"><span lang="ko">〈미지의 새싹〉</span><span lang="en">〈Unknown Sprout〉</span></p>
+            <p class="work-meta" lang="ko">Hi~so AI디자인아트융합컨퍼런스, 2026.03</p>
+            <p class="work-meta" lang="en">Hi~so AI Design–Art Convergence Conference, Mar 2026</p>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <p>© 2026 <span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></p>
+    <p><span lang="ko">마지막 수정 2026년 12월</span><span lang="en">Last updated December 2026</span></p>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Image viewer">
+  <button class="viewer-close" type="button"><span lang="ko">닫기</span><span lang="en">Close</span></button>
+  <img alt="">
+  <div class="viewer-caption"></div>
+</dialog>
+
+</body>
+</html>

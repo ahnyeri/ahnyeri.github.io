@@ -2,18 +2,21 @@
 (function () {
   var root = document.documentElement;
   var KEY = 'yeri-lang';
-  var TITLES = {
-    ko: 'Art You Read | 안예리',
-    en: 'Art You Read | Ahn Yeri'
-  };
   var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-set-lang]'));
+  /* 언어마다 다른 주소로 가는 링크: href = 한국어, data-href-en = 영어 */
+  var langLinks = Array.prototype.slice.call(document.querySelectorAll('a[data-href-en]'));
+  langLinks.forEach(function (a) { a.setAttribute('data-href-ko', a.getAttribute('href')); });
 
   function apply(lang, remember) {
     root.setAttribute('data-lang', lang);
     root.lang = lang;
-    document.title = TITLES[lang];
+    var title = root.getAttribute('data-title-' + lang);
+    if (title) document.title = title;
     buttons.forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang));
+    });
+    langLinks.forEach(function (a) {
+      a.setAttribute('href', a.getAttribute('data-href-' + lang) || a.getAttribute('data-href-ko'));
     });
     if (remember) {
       try { localStorage.setItem(KEY, lang); } catch (e) { /* 저장이 막힌 브라우저는 무시 */ }
@@ -29,14 +32,14 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* 그림을 누르면 크게 보기 */
+  /* 그림을 누르면 크게 보기 (링크로 된 웹툰 표지는 제외) */
   var viewer = document.getElementById('viewer');
   if (!viewer || typeof viewer.showModal !== 'function') return;
   var vImg = viewer.querySelector('img');
   var vCap = viewer.querySelector('.viewer-caption');
 
   document.addEventListener('click', function (e) {
-    var frame = e.target.closest('.frame');
+    var frame = e.target.closest('button.frame');
     if (!frame || frame.classList.contains('is-empty')) return;
     var img = frame.querySelector('img');
     if (!img || !img.complete || !img.naturalWidth) return;

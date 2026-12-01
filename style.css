@@ -146,16 +146,16 @@ a:hover { text-decoration-color: currentColor; }
   font-family: var(--title);
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(2.6rem, 5vw, 3.75rem);
-  line-height: 1.05;
+  font-size: clamp(4rem, 8vw, 6.75rem);
+  line-height: 1;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
 
 .hero-sub {
-  margin-top: 0.9rem;
+  margin-top: 1rem;
   font-family: var(--head);
-  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
   font-weight: 500;
   line-height: 1.5;
 }
@@ -257,6 +257,12 @@ a:hover { text-decoration-color: currentColor; }
 .grid { display: grid; gap: 2.25rem 1.25rem; }
 .grid--serial { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .grid--serial figcaption { text-align: center; }
+.work-title a { text-decoration: none; }
+.work-title a:hover { text-decoration: underline; }
+.work-link { margin-top: 0.35rem; font-size: 0.875rem; }
+.work-link a { color: var(--wine); text-decoration-color: rgba(138, 34, 40, 0.35); }
+a.frame { cursor: pointer; }
+a.frame:hover img { opacity: 0.92; }
 
 .work figcaption { margin-top: 0.85rem; }
 .work-title { font-family: var(--head); font-weight: 600; line-height: 1.45; }
@@ -269,6 +275,19 @@ a:hover { text-decoration-color: currentColor; }
   margin-top: 3.25rem;
 }
 .section-title + .cols { margin-top: 0; }
+
+/* 목록을 한 줄로 쌓는 칸 (Works 아래 목록, Activities, CV) */
+.stack { max-width: 54rem; margin-top: 3.5rem; }
+.section-title + .stack { margin-top: 0; }
+.section-title + .stack > .sub-title:first-child { margin-top: 0; }
+.stack > .sub-title:first-child { margin-top: 0; }
+
+/* 소제목 옆 링크 (전시 → 그림으로 보기) */
+.sub-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 3.25rem 0 1.25rem; }
+.sub-head .sub-title { margin: 0; }
+.more { font-family: var(--nav); font-size: 0.875rem; color: var(--wine); text-decoration-color: rgba(138, 34, 40, 0.35); white-space: nowrap; }
+.rows a { text-decoration-color: #CFCFCA; }
+.rows a:hover { color: var(--wine); text-decoration-color: currentColor; }
 .cols .sub-title:not(:first-child) { margin-top: 3rem; }
 
 /* 연도 + 내용 목록 */
@@ -296,6 +315,24 @@ html[data-lang="en"] .rows li { grid-template-columns: 8.25rem minmax(0, 1fr); }
 .topics dt { font-family: var(--head); font-weight: 600; font-size: 1.1rem; margin-bottom: 0.3rem; }
 .topics dt::before { content: "•"; position: absolute; left: 0; color: var(--wine); }
 .topics dd { color: var(--muted); }
+
+/* ---------- 전시 그림 페이지 ---------- */
+.section--page { padding-top: clamp(2.5rem, 6vh, 4rem); }
+.back { font-family: var(--nav); font-size: 0.875rem; margin-bottom: 1.5rem; }
+.back a { color: var(--muted); }
+.page-lead { margin: -1.75rem 0 2.75rem; color: var(--muted); }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3rem 1.5rem;
+  align-items: start;
+}
+/* 작품은 자르지 않고 원래 비율 그대로 */
+.frame--art { aspect-ratio: auto; background: none; border-radius: 2px; }
+.frame--art img { height: auto; object-fit: contain; }
+.frame--art.is-empty { aspect-ratio: 4 / 5; background: var(--panel); }
+.gallery .work { scroll-margin-top: calc(var(--header-h) + 1.5rem); }
+.gallery .work:target .work-title { color: var(--wine); }
 
 /* ---------- 연락 ---------- */
 .contact {
@@ -361,6 +398,7 @@ html[data-lang="en"] .rows li { grid-template-columns: 8.25rem minmax(0, 1fr); }
 
 /* ---------- 태블릿 ---------- */
 @media (max-width: 960px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cols { grid-template-columns: minmax(0, 1fr); }
   .cols .sub-title { margin-top: 3rem; }
   .cols > div:first-child > .sub-title:first-child { margin-top: 0; }
@@ -383,7 +421,10 @@ html[data-lang="en"] .rows li { grid-template-columns: 8.25rem minmax(0, 1fr); }
   .nav::-webkit-scrollbar { display: none; }
 
   .brand img { height: 2.2rem; }
-  .hero { min-height: calc(88svh - var(--header-h)); }
+  .hero { min-height: calc(64svh - var(--header-h)); padding: 2.5rem 0 3rem; }
+  .hero-title { font-size: clamp(3.5rem, 17vw, 4.75rem); }
+  .hero-role { margin-top: 2rem; }
+  .gallery { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
   .grid--serial { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* 홀수 개일 때 마지막 표지는 가운데로 */
   .grid--serial .work:last-child:nth-child(odd) {
