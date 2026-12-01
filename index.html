@@ -8,7 +8,9 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Art You Read | 안예리 Ahn Yeri">
   <meta property="og:description" content="웹툰이 만들어지고 읽히는 조건을 연구하고, 직접 그립니다.">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <!-- 언어 결정: 주소 끝의 ?lang=en → 지난번 선택 → 브라우저 언어 순서 -->
   <script>
@@ -26,8 +28,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="script.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=4" defer></script>
 </head>
 <body>
 
@@ -35,7 +37,7 @@
 
 <header class="masthead">
   <div class="masthead-inner">
-    <a class="brand" href="#top" aria-label="AYR, Ahn Yeri">AYR</a>
+    <a class="brand" href="#top"><img src="logo.svg" alt="AYR, Ahn Yeri" width="366" height="377"></a>
     <nav class="nav" aria-label="Sections">
       <a href="#works">Works</a>
       <a href="#research">Research</a>
@@ -52,39 +54,26 @@
 
 <main id="main">
 
-  <!-- ═════════ 첫 화면 ═════════
-       ✏️ 대표 그림: images/hero.jpg 로 올리면 자동으로 바뀝니다. (세로 4:5 권장) -->
-  <section class="hero wrap" id="top">
-    <div class="hero-text">
-      <p class="hero-role"><span lang="ko">웹툰 작가·연구자 안예리</span><span lang="en">Ahn Yeri, webtoon artist and researcher</span></p>
-      <!-- ✏️ 타이틀: 세 단어의 첫 글자 A·Y·R = Ahn Yeri -->
-      <h1 class="hero-title">Art You Read</h1>
-      <p class="hero-sub">
-        <span lang="ko">읽는 그림을 그리고, 그 그림이 읽히는 방식을 연구합니다.</span>
-        <span lang="en">Webtoons are art you read. I draw them, and I study how they are read.</span>
-      </p>
-      <p class="hero-intro" lang="ko">부산대학교 대학원 디자인학과 석사과정. 〈사랑은 비를 타고〉(네이버시리즈), 〈이너뷰티 클리닉〉(케이툰·블라이스)을 연재했고, 지금은 웹툰 플랫폼의 연령등급과 창작 환경을 연구합니다.</p>
-      <p class="hero-intro" lang="en">MA student, Department of Design, Pusan National University. I have serialized webtoons including 〈Rising in the Rain〉 (Naver Series) and 〈Inner Beauty Clinic〉 (Blice), and now research age ratings on webtoon platforms and the conditions of creative work.</p>
-      <p class="hero-actions">
-        <a class="btn" href="#works"><span lang="ko">작업 보기</span><span lang="en">See works</span></a>
-        <a class="link" href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a>
-      </p>
+  <!-- ═════════ 첫 화면 ═════════ -->
+  <section class="hero" id="top">
+    <div class="hero-inner wrap">
+      <!-- ✏️ 타이틀: Art·You·Read 첫 글자 = AYR -->
+      <h1 class="hero-title">Art You Read. Webtoon</h1>
+      <p class="hero-sub">네가 읽는 예술. 웹툰</p>
+      <p class="hero-role"><span lang="ko">웹툰작가, 연구자 안예리</span><span lang="en">Ahn Yeri, webtoon artist and researcher</span></p>
+      <p class="hero-mail"><a href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a></p>
+      <p class="hero-actions"><a class="btn" href="#works">Works</a></p>
     </div>
-    <figure class="hero-figure">
-      <button class="frame frame--hero" type="button" data-file="images/hero.jpg" aria-label="대표 그림 크게 보기 / View image">
-        <img src="images/hero.jpg" alt="안예리 대표 그림 / Ahn Yeri, featured illustration" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-      </button>
-    </figure>
   </section>
 
   <!-- ═════════ 작업 ═════════
-       ✏️ 그림 넣는 법: 각 칸의 data-file 에 적힌 이름 그대로 images 폴더에 올리면 자동으로 바뀝니다.
-       ✏️ 작품을 추가하려면 <figure class="work"> … </figure> 한 덩어리를 복사해 붙여 넣으세요. -->
+       ✏️ 표지 넣는 법: 각 칸의 data-file 에 적힌 이름 그대로 images 폴더에 올리면 자동으로 바뀝니다.
+       ✏️ 웹툰을 추가하려면 <figure class="work"> … </figure> 한 덩어리를 복사해 붙여 넣으세요. -->
   <section class="section" id="works" aria-labelledby="h-works">
     <div class="wrap">
       <h2 class="section-title" id="h-works">Works</h2>
 
-      <h3 class="sub-title"><span lang="ko">연재</span><span lang="en">Serials</span></h3>
+      <h3 class="sub-title"><span lang="ko">웹툰</span><span lang="en">Webtoons</span></h3>
       <div class="grid grid--serial">
 
         <figure class="work">
@@ -120,109 +109,27 @@
           </figcaption>
         </figure>
 
-        <figure class="work">
-          <button class="frame frame--cover" type="button" data-file="images/serial-annyeongyeobo.jpg" aria-label="크게 보기 / View">
-            <img src="images/serial-annyeongyeobo.jpg" alt="〈안녕여보〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-          </button>
-          <figcaption>
-            <p class="work-title">〈안녕여보〉</p>
-            <p class="work-meta" lang="ko">SBS 애니갤러리 단편 방영, 2017<br>대학만화애니메이션최강전 우수상, 2016</p>
-            <p class="work-meta" lang="en">Short aired on SBS Ani Gallery, 2017<br>Excellence Award, University Comics &amp; Animation Championship, 2016</p>
-          </figcaption>
-        </figure>
-
-      </div>
-
-      <h3 class="sub-title"><span lang="ko">전시</span><span lang="en">Exhibitions</span></h3>
-      <div class="grid grid--gallery">
-
-        <figure class="work">
-          <button class="frame" type="button" data-file="images/ex-putto-place.jpg" aria-label="크게 보기 / View">
-            <img src="images/ex-putto-place.jpg" alt="〈풋토의 자리〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-          </button>
-          <figcaption>
-            <p class="work-title"><span lang="ko">〈풋토의 자리〉</span><span lang="en">〈풋토의 자리〉 [Putto’s Place]</span></p>
-            <p class="work-meta">B AI SEQUENCE, 2026.09</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work">
-          <button class="frame" type="button" data-file="images/ex-world.jpg" aria-label="크게 보기 / View">
-            <img src="images/ex-world.jpg" alt="〈세계〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-          </button>
-          <figcaption>
-            <p class="work-title"><span lang="ko">〈세계〉</span><span lang="en">〈세계〉 [World]</span></p>
-            <p class="work-meta" lang="ko">부산대학교 예술대학 예술의 바다 전시회, 2026.09</p>
-            <p class="work-meta" lang="en">Sea of Art exhibition, College of Arts, Pusan National University, Sep 2026</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work">
-          <button class="frame" type="button" data-file="images/ex-his-name-is-putto.jpg" aria-label="크게 보기 / View">
-            <img src="images/ex-his-name-is-putto.jpg" alt="His Name is Putto: Unripe, but Unique" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-          </button>
-          <figcaption>
-            <p class="work-title">〈His Name is Putto: Unripe, but Unique〉</p>
-            <p class="work-meta" lang="ko">광주 글로벌 대학교 비엔날레, 2026.09</p>
-            <p class="work-meta" lang="en">Gwangju Global University Biennale, Sep 2026</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work">
-          <button class="frame" type="button" data-file="images/ex-innerbeauty.jpg" aria-label="크게 보기 / View">
-            <img src="images/ex-innerbeauty.jpg" alt="〈이너뷰티 클리닉〉 일러스트" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-          </button>
-          <figcaption>
-            <p class="work-title"><span lang="ko">〈이너뷰티 클리닉〉</span><span lang="en">〈Inner Beauty Clinic〉</span></p>
-            <p class="work-meta" lang="ko">2026 천안 K-컬처 박람회, 인도네시아 참여 작가 작품 전시, 2026.09</p>
-            <p class="work-meta" lang="en">2026 Cheonan K-Culture Expo, works by artists from the Indonesia program, Sep 2026</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work">
-          <button class="frame" type="button" data-file="images/ex-call-him-putto.jpg" aria-label="크게 보기 / View">
-            <img src="images/ex-call-him-putto.jpg" alt="Call Him Put-to" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-          </button>
-          <figcaption>
-            <p class="work-title">〈Call Him Put-to〉</p>
-            <p class="work-meta" lang="ko">한국만화웹툰학회 봄 국제교류전, 2026.05</p>
-            <p class="work-meta" lang="en">COWEKO Spring International Exchange Exhibition, May 2026</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work">
-          <button class="frame" type="button" data-file="images/ex-new-sprout.jpg" aria-label="크게 보기 / View">
-            <img src="images/ex-new-sprout.jpg" alt="〈미지의 새싹〉" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.closest('.frame').disabled=true;this.remove()">
-          </button>
-          <figcaption>
-            <p class="work-title"><span lang="ko">〈미지의 새싹〉</span><span lang="en">〈미지의 새싹〉 [Unknown Sprout]</span></p>
-            <p class="work-meta" lang="ko">Hi~so AI디자인아트융합컨퍼런스, 2026.03</p>
-            <p class="work-meta" lang="en">Hi~so AI Design–Art Convergence Conference, Mar 2026</p>
-          </figcaption>
-        </figure>
-
       </div>
 
       <div class="cols">
         <div>
-          <h3 class="sub-title"><span lang="ko">일러스트·만화 제작</span><span lang="en">Illustration and comics</span></h3>
+          <h3 class="sub-title"><span lang="ko">웹툰 제작 참여</span><span lang="en">Webtoon production credits</span></h3>
           <ol class="rows">
-            <li><span class="when">2025.12</span><span lang="ko">코믹테크 부활 프로젝트 〈투닝플러스×작가 콜라보〉 참여</span><span lang="en">Comic-tech revival project, Tooning Plus × artist collaboration</span></li>
-            <li><span class="when">2025.12</span><span lang="ko">수영구 문화도시 ‘민락문화캠핑, 골목길주민 북토크’ 일러스트 (4쪽)</span><span lang="en">Illustrations for Suyeong-gu Culture City events, 4 pages</span></li>
-            <li><span class="when">2025.11</span><span lang="ko">수필 〈오미마〉 표지 일러스트와 타이틀</span><span lang="en">Cover illustration and title for the essay book 〈오미마〉</span></li>
-            <li><span class="when">2025.09</span><span lang="ko">부산 웹툰 페스티벌 〈데뷔작/기획작/영화화발표〉 참여</span><span lang="en">Busan Webtoon Festival, debut, planned work, and film adaptation session</span></li>
-            <li><span class="when">2017</span><span lang="ko">수영팔도시장 〈팔도 떡방〉 만화 (4쪽)</span><span lang="en">Comic 〈팔도 떡방〉 for Suyeong Paldo Market, 4 pages</span></li>
-            <li><span class="when">2016</span><span lang="ko">부산 KBS 〈청춘 일러스트〉 삽화</span><span lang="en">Illustrations for KBS Busan program 〈청춘 일러스트〉</span></li>
-            <li><span class="when">2016</span><span lang="ko">부산 콘텐츠코리아랩 〈스토커〉 캐릭터 콘셉트와 만화 (5쪽)</span><span lang="en">Character concept and comic for 〈스토커〉, Content Korea Lab Busan, 5 pages</span></li>
-          </ol>
-        </div>
-        <div>
-          <h3 class="sub-title"><span lang="ko">제작 참여</span><span lang="en">Production credits</span></h3>
-          <ol class="rows">
-            <li><span class="when"><span lang="ko">2026.09–</span><span lang="en">Sep 2026–</span></span><span lang="ko">〈대학원툰〉 채색, 편집</span><span lang="en">〈대학원툰〉, coloring and editing</span></li>
+            <li><span class="when"><span lang="ko">2026.09 ~&nbsp;현재</span><span lang="en">Sep 2026 –&nbsp;present</span></span><span lang="ko">〈대학원툰〉 채색, 편집</span><span lang="en">〈대학원툰〉, coloring and editing</span></li>
             <li><span class="when">2018</span><span lang="ko">〈내 남편의 스토커〉 채색</span><span lang="en">〈내 남편의 스토커〉, coloring</span></li>
             <li><span class="when">2017</span><span lang="ko">탑툰 〈나싸〉 채색, 배경</span><span lang="en">〈나싸〉 (Toptoon), coloring and backgrounds</span></li>
             <li><span class="when">2016</span><span lang="ko">카카오페이지 〈강철의 열제〉 채색, 편집</span><span lang="en">〈강철의 열제〉 (KakaoPage), coloring and editing</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="sub-title"><span lang="ko">전시</span><span lang="en">Exhibitions</span></h3>
+          <ol class="rows">
+            <li><span class="when">2026.09</span><span lang="ko">〈풋토의 자리〉, B AI SEQUENCE</span><span lang="en">〈풋토의 자리〉 [Putto’s Place], B AI SEQUENCE</span></li>
+            <li><span class="when">2026.09</span><span lang="ko">〈세계〉, 부산대학교 예술대학 예술의 바다 전시회</span><span lang="en">〈세계〉 [World], Sea of Art exhibition, College of Arts, Pusan National University</span></li>
+            <li><span class="when">2026.09</span><span lang="ko">〈His Name is Putto: Unripe, but Unique〉, 광주 글로벌 대학교 비엔날레</span><span lang="en">〈His Name is Putto: Unripe, but Unique〉, Gwangju Global University Biennale</span></li>
+            <li><span class="when">2026.09</span><span lang="ko">〈이너뷰티 클리닉〉, 2026 천안 K-컬처 박람회 인도네시아 참여 작가 작품 전시</span><span lang="en">〈Inner Beauty Clinic〉, 2026 Cheonan K-Culture Expo, works by artists from the Indonesia program</span></li>
+            <li><span class="when">2026.05</span><span lang="ko">〈Call Him Put-to〉, 한국만화웹툰학회 봄 국제교류전</span><span lang="en">〈Call Him Put-to〉, COWEKO Spring International Exchange Exhibition</span></li>
+            <li><span class="when">2026.03</span><span lang="ko">〈미지의 새싹〉, Hi~so AI디자인아트융합컨퍼런스</span><span lang="en">〈미지의 새싹〉 [Unknown Sprout], Hi~so AI Design–Art Convergence Conference</span></li>
           </ol>
         </div>
       </div>
@@ -276,7 +183,7 @@
             <li>
               <span class="when">2026.05</span>
               <span>
-                <strong class="paper"><span lang="ko">〈디지털 창작환경의 역할〉</span><span lang="en">[The Role of the Digital Creative Environment]</span></strong>
+                <strong class="paper"><span lang="ko">「디지털 창작환경의 역할」</span><span lang="en">[The Role of the Digital Creative Environment]</span></strong>
                 <span class="paper-meta" lang="ko">한국만화웹툰학회 봄 학술대회 발표</span>
                 <span class="paper-meta" lang="en">COWEKO Spring Conference</span>
               </span>
@@ -285,8 +192,8 @@
 
           <h3 class="sub-title"><span lang="ko">학술 활동</span><span lang="en">Academic service</span></h3>
           <ol class="rows">
-            <li><span class="when"><span lang="ko">2026.04–</span><span lang="en">Apr 2026–</span></span><span lang="ko">BK21 지역 스토리텔링 콘텐츠 디자인 전문인력 양성팀 참여</span><span lang="en">Member, BK21 regional storytelling content design training team</span></li>
-            <li><span class="when"><span lang="ko">2026.03–</span><span lang="en">Mar 2026–</span></span><span lang="ko">한국만화웹툰학회(COWEKO) 학술간사</span><span lang="en">Academic secretary, COWEKO</span></li>
+            <li><span class="when"><span lang="ko">2026.04 ~&nbsp;현재</span><span lang="en">Apr 2026 –&nbsp;present</span></span><span lang="ko">BK21 지역 스토리텔링 콘텐츠 디자인 전문인력 양성팀 참여</span><span lang="en">Member, BK21 regional storytelling content design training team</span></li>
+            <li><span class="when"><span lang="ko">2026.03 ~&nbsp;현재</span><span lang="en">Mar 2026 –&nbsp;present</span></span><span lang="ko">한국만화웹툰학회(COWEKO) 학술간사</span><span lang="en">Academic secretary, COWEKO</span></li>
           </ol>
         </div>
       </div>
@@ -299,18 +206,27 @@
       <h2 class="section-title" id="h-activities">Activities</h2>
       <div class="cols">
         <div>
+          <h3 class="sub-title"><span lang="ko">활동</span><span lang="en">Projects and writing</span></h3>
+          <ol class="rows">
+            <li><span class="when">2026.08</span><span lang="ko">만화규장각 인터뷰 「산호 작가와 〈장례식 케이크 전문점 연옥당〉 이야기」</span><span lang="en">Interview for Manhwa Gyujanggak: Sanho and <cite>Purgatory Funeral Cakes</cite></span></li>
+            <li><span class="when">2026.08</span><span lang="ko">기획기사 「[글로벌 웹툰 교육 르포01] 웹툰이라는 공통 언어로 소통한 인도네시아에서의 열흘」</span><span lang="en">Feature: [Global Webtoon Education Report 01: Ten Days in Indonesia, Speaking the Common Language of Webtoons]</span></li>
+            <li><span class="when">2025.12</span><span lang="ko">코믹테크 부활 프로젝트 〈투닝플러스×작가 콜라보〉 참여</span><span lang="en">Comic-tech revival project, Tooning Plus × artist collaboration</span></li>
+            <li><span class="when">2025.12</span><span lang="ko">수영구 문화도시 ‘민락문화캠핑, 골목길주민 북토크’ 일러스트 (4쪽)</span><span lang="en">Illustrations for Suyeong-gu Culture City events, 4 pages</span></li>
+            <li><span class="when">2025.11</span><span lang="ko">수필 〈오미마〉 표지 일러스트와 타이틀</span><span lang="en">Cover illustration and title for the essay book 〈오미마〉</span></li>
+            <li><span class="when">2025.09</span><span lang="ko">부산 웹툰 페스티벌 〈데뷔작/기획작/영화화발표〉 참여</span><span lang="en">Busan Webtoon Festival, debut, planned work, and film adaptation session</span></li>
+            <li><span class="when">2017</span><span lang="ko">〈안녕여보〉 SBS 애니갤러리 단편 방영</span><span lang="en">〈안녕여보〉, short aired on SBS Ani Gallery</span></li>
+            <li><span class="when">2017</span><span lang="ko">수영팔도시장 〈팔도 떡방〉 만화 (4쪽)</span><span lang="en">Comic 〈팔도 떡방〉 for Suyeong Paldo Market, 4 pages</span></li>
+            <li><span class="when">2016</span><span lang="ko">〈안녕여보〉 대학만화애니메이션최강전 우수상</span><span lang="en">〈안녕여보〉, Excellence Award, University Comics &amp; Animation Championship</span></li>
+            <li><span class="when">2016</span><span lang="ko">부산 KBS 〈청춘 일러스트〉 삽화</span><span lang="en">Illustrations for KBS Busan program 〈청춘 일러스트〉</span></li>
+            <li><span class="when">2016</span><span lang="ko">부산 콘텐츠코리아랩 〈스토커〉 캐릭터 콘셉트와 만화 (5쪽)</span><span lang="en">Character concept and comic for 〈스토커〉, Content Korea Lab Busan, 5 pages</span></li>
+          </ol>
+        </div>
+        <div>
           <h3 class="sub-title"><span lang="ko">교육</span><span lang="en">Teaching</span></h3>
           <ol class="rows">
             <li><span class="when">2026.07</span><span lang="ko">청년 K-컬처 글로벌 프런티어 ‘웹툰로드 인도네시아’ 웹툰교육1팀 팀장. 자카르타에서 인도네시아 예비 웹툰작가 대상 기초 웹툰 교육</span><span lang="en">Team leader, Webtoon Education Team 1, Webtoon Road Indonesia (Youth K-Culture Global Frontier). Foundational webtoon training for aspiring artists in Jakarta</span></li>
             <li><span class="when">2026.05</span><span lang="ko">부산대학교 특강 〈작품 기획서 작성법〉</span><span lang="en">Guest lecture, Pusan National University: [How to Write a Project Proposal]</span></li>
             <li><span class="when">2011</span><span lang="ko">대구 리얼모션 입시만화학원 강사</span><span lang="en">Instructor, Real Motion comics academy, Daegu</span></li>
-          </ol>
-        </div>
-        <div>
-          <h3 class="sub-title"><span lang="ko">기고</span><span lang="en">Writing</span></h3>
-          <ol class="rows">
-            <li><span class="when">2026.08</span><span lang="ko">만화규장각 인터뷰 「산호 작가와 〈장례식 케이크 전문점 연옥당〉 이야기」</span><span lang="en">Interview for Manhwa Gyujanggak: Sanho and <cite>Purgatory Funeral Cakes</cite></span></li>
-            <li><span class="when">2026.08</span><span lang="ko">기획기사 「[글로벌 웹툰 교육 르포01] 웹툰이라는 공통 언어로 소통한 인도네시아에서의 열흘」</span><span lang="en">Feature: [Global Webtoon Education Report 01: Ten Days in Indonesia, Speaking the Common Language of Webtoons]</span></li>
           </ol>
         </div>
       </div>
@@ -325,7 +241,7 @@
         <div>
           <h3 class="sub-title"><span lang="ko">학력</span><span lang="en">Education</span></h3>
           <ol class="rows">
-            <li><span class="when"><span lang="ko">2025.09–</span><span lang="en">Sep 2025–</span></span><span lang="ko">부산대학교 대학원 디자인학과 석사과정 (2027.08 졸업 예정)</span><span lang="en">MA, Department of Design, Pusan National University (expected Aug 2027)</span></li>
+            <li><span class="when"><span lang="ko">2025.09 ~&nbsp;현재</span><span lang="en">Sep 2025 –&nbsp;present</span></span><span lang="ko">부산대학교 대학원 디자인학과 석사과정 (2027.08 졸업 예정)</span><span lang="en">MA, Department of Design, Pusan National University (expected Aug 2027)</span></li>
             <li><span class="when"><span lang="ko">2010.03</span><span lang="en">Mar 2010</span></span><span lang="ko">부산대학교 디자인학과 애니메이션전공 입학</span><span lang="en">Entered Pusan National University, Department of Design (Animation)</span></li>
             <li><span class="when"><span lang="ko">2010.02</span><span lang="en">Feb 2010</span></span><span lang="ko">경북예술고등학교 애니메이션 전공 졸업</span><span lang="en">Graduated, Gyeongbuk Arts High School (Animation)</span></li>
           </ol>
@@ -346,9 +262,9 @@
   <section class="contact" id="contact" aria-labelledby="h-contact">
     <div class="wrap">
       <h2 class="section-title" id="h-contact">Contact</h2>
-      <p class="contact-lead" lang="ko">연재, 일러스트, 강의, 연구 협업 제안은 메일로 보내 주세요.</p>
-      <p class="contact-lead" lang="en">For serials, illustration, teaching, or research collaboration, please write to me.</p>
-      <p><a class="mail" href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a></p>
+      <p class="contact-lead" lang="ko">웹툰 연재, 강의, 연구 협업 제안은 메일로 연락주세요.</p>
+      <p class="contact-lead" lang="en">For webtoon serials, teaching, or research collaboration, please get in touch by email.</p>
+      <p class="contact-mail"><a class="mail" href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a></p>
     </div>
   </section>
 
@@ -357,7 +273,7 @@
 <footer class="colophon">
   <div class="wrap">
     <p>© 2026 <span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></p>
-    <p><span lang="ko">마지막 수정 2026년 11월</span><span lang="en">Last updated November 2026</span></p>
+    <p><span lang="ko">마지막 수정 2026년 12월</span><span lang="en">Last updated December 2026</span></p>
   </div>
 </footer>
 
