@@ -376,6 +376,47 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
   border-radius: 2px;
 }
 
+/* ---------- 작품활동 페이지 ---------- */
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
+  gap: 1.5rem clamp(2rem, 4vw, 3.5rem);
+  padding: 2.25rem 0 2.5rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+.project-when { font-size: 0.875rem; color: var(--muted); }
+.project-title {
+  margin-top: 0.35rem;
+  font-family: var(--head);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.project:target .project-title { color: var(--wine); }
+.project-meta { margin-top: 0.3rem; font-size: 0.9rem; color: var(--muted); }
+.project-links { margin-top: 0.9rem; font-size: 0.9rem; }
+.project-links a { color: var(--wine); text-decoration-color: rgba(138, 34, 40, 0.35); }
+.project-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0.75rem;
+  align-content: start;
+}
+/* 작품을 자르지 않고 4:5 칸 안에 맞춰 보여 줍니다 */
+.frame--thumb { aspect-ratio: 4 / 5; background: var(--tint); border-radius: 2px; }
+.frame--thumb img { object-fit: contain; }
+.frame--thumb.is-empty { background: var(--panel); }
+.viewer-caption .project-meta { color: rgba(242, 242, 240, 0.75); }
+.viewer-caption .project-when { color: rgba(242, 242, 240, 0.6); }
+
+/* ---------- 영상 페이지 ---------- */
+.film { max-width: 60rem; }
+.video { margin-top: 1.75rem; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 2px; overflow: hidden; }
+.video-frame iframe,
+.video-frame video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
 /* ---------- 연락 ---------- */
 .contact {
   padding: clamp(4.5rem, 10vh, 7rem) 0;
@@ -470,6 +511,8 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
   .gallery { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
   /* 휴대폰은 PDF 를 페이지 안에 띄우지 못하는 경우가 많아 'PDF 열기' 버튼만 보여 줍니다 */
   .pdf-frame { display: none; }
+  .project { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+  .project-images { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
   .grid--serial { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* 홀수 개일 때 마지막 표지는 가운데로 */
   .grid--serial .work:last-child:nth-child(odd) {

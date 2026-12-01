@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-title-ko="Projects | 안예리" data-title-en="Projects | Ahn Yeri">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | 안예리</title>
+  <meta name="description" content="안예리의 작품활동. Projects by Ahn Yeri.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | 안예리 Ahn Yeri">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <script>
+    (function () {
+      var l = null;
+      try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+      if (l !== 'ko' && l !== 'en') { try { l = localStorage.getItem('yeri-lang'); } catch (e) {} }
+      if (l !== 'ko' && l !== 'en') { l = /^ko\b/i.test(navigator.language || 'ko') ? 'ko' : 'en'; }
+      document.documentElement.setAttribute('data-lang', l);
+      document.documentElement.lang = l;
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="script.js?v=7" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main"><span lang="ko">본문으로 건너뛰기</span><span lang="en">Skip to content</span></a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="AYR, Ahn Yeri" width="366" height="377"></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html#works">Works</a>
+      <a href="index.html#research">Research</a>
+      <a href="index.html#activities">Activities</a>
+      <a href="index.html#cv">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ═════════ 작품활동 ═════════
+       ✏️ 그림 넣는 법: 각 작품의 data-base 이름 뒤에 -1, -2, -3 … 을 붙여 images 폴더에 올리면
+          순서대로 자동으로 나타납니다. 예) project-stalker-1.jpg, project-stalker-2.jpg …
+          (번호가 중간에 빠지면 그 앞까지만 보입니다.)
+       ✏️ 웹툰 세 작품은 홈페이지 표지(serial-…jpg)가 먼저 나오고, project-…-1.jpg 부터 이어서 나옵니다.
+       ✏️ 작품을 추가하려면 <article class="project" id="…"> … </article> 한 덩어리를 복사해 붙여 넣고,
+          index.html 작품활동 목록에도 같은 id 로 링크(projects.html#id)를 걸어 주세요. -->
+  <section class="section section--page" aria-labelledby="h-projects">
+    <div class="wrap">
+      <p class="back"><a href="index.html#works"><span lang="ko">Works로 돌아가기</span><span lang="en">Back to Works</span></a></p>
+      <h1 class="section-title" id="h-projects">Projects</h1>
+      <p class="page-lead"><span lang="ko">그림을 누르면 크게 볼 수 있습니다.</span><span lang="en">Select an image to see it larger.</span></p>
+
+      <article class="project" id="minrak-camping">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2025.12</p>
+            <h2 class="project-title"><span lang="ko">‘민락문화캠핑, 골목길주민 북토크’ 일러스트</span><span lang="en">Illustrations for Suyeong-gu Culture City events</span></h2>
+            <p class="project-meta" lang="ko">수영구 문화도시, 4쪽</p>
+            <p class="project-meta" lang="en">Suyeong-gu Culture City, 4 pages</p>
+          </div>
+        </div>
+        <div class="project-images" data-base="images/project-minrak-camping"></div>
+      </article>
+
+      <article class="project" id="omima">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2025.11</p>
+            <h2 class="project-title"><span lang="ko">수필 〈오미마〉 표지</span><span lang="en">Cover for the essay book 〈Omima〉</span></h2>
+            <p class="project-meta" lang="ko">표지 일러스트와 타이틀</p>
+            <p class="project-meta" lang="en">Cover illustration and title</p>
+          </div>
+        </div>
+        <div class="project-images" data-base="images/project-omima"></div>
+      </article>
+
+      <!-- 케이툰(2025.12.31), 블라이스(2026.06.30) 서비스 종료로 연재처 링크 없음 -->
+      <article class="project" id="inner-beauty-clinic">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2024.05–2024.08</p>
+            <h2 class="project-title"><span lang="ko">〈이너뷰티 클리닉〉</span><span lang="en">〈Inner Beauty Clinic〉</span></h2>
+            <p class="project-meta" lang="ko">케이툰·블라이스 연재, 20부작 완결</p>
+            <p class="project-meta" lang="en">KTOON and Blice, 20 episodes, completed</p>
+          </div>
+        </div>
+        <div class="project-images" data-base="images/project-innerbeauty">
+          <button class="frame frame--thumb" type="button" data-file="images/serial-innerbeauty.jpg" aria-label="크게 보기 / View">
+            <img src="images/serial-innerbeauty.jpg" alt="〈이너뷰티 클리닉〉 표지" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+        </div>
+      </article>
+
+      <article class="project" id="love-falls-like-rain">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2021.02–2022.04</p>
+            <h2 class="project-title"><span lang="ko">〈사랑은 비를 타고〉</span><span lang="en">〈Love Falls Like Rain〉</span></h2>
+            <p class="project-meta" lang="ko">네이버시리즈 연재, 52부작 완결</p>
+            <p class="project-meta" lang="en">Naver Series, 52 episodes, completed</p>
+          </div>
+          <p class="project-links"><a href="https://ridibooks.com/books/4421005610" data-href-en="https://www.webtoons.com/en/romance/love-falls-like-rain/list?title_no=2856" target="_blank" rel="noopener"><span lang="ko">리디에서 보기</span><span lang="en">Read on WEBTOON</span></a></p>
+        </div>
+        <div class="project-images" data-base="images/project-loverain">
+          <button class="frame frame--thumb" type="button" data-file="images/serial-loverain.jpg" aria-label="크게 보기 / View">
+            <img src="images/serial-loverain.jpg" alt="〈사랑은 비를 타고〉 표지" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+        </div>
+      </article>
+
+      <article class="project" id="giihango">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2017</p>
+            <h2 class="project-title"><span lang="ko">〈기이한고〉</span><span lang="en">〈Giihango〉</span></h2>
+            <p class="project-meta" lang="ko">코믹통 연재, 20부작 미완결</p>
+            <p class="project-meta" lang="en">Comictong, 20 episodes, unfinished</p>
+          </div>
+        </div>
+        <div class="project-images" data-base="images/project-giihango">
+          <button class="frame frame--thumb" type="button" data-file="images/serial-giihango.jpg" aria-label="크게 보기 / View">
+            <img src="images/serial-giihango.jpg" alt="〈기이한고〉 표지" loading="lazy" onerror="this.closest('.frame').classList.add('is-empty');this.remove()">
+          </button>
+        </div>
+      </article>
+
+      <article class="project" id="annyeong-yeobo">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2017</p>
+            <h2 class="project-title"><span lang="ko">〈안녕여보〉</span><span lang="en">〈Annyeong, Yeobo〉</span></h2>
+            <p class="project-meta" lang="ko">SBS 애니갤러리 단편 방영, 2016 대학만화애니메이션최강전 우수상</p>
+            <p class="project-meta" lang="en">Short aired on SBS Ani Gallery; Excellence Award, University Comics &amp; Animation Championship, 2016</p>
+          </div>
+          <p class="project-links"><a href="annyeong-yeobo.html"><span lang="ko">영상 보기</span><span lang="en">Watch</span></a></p>
+        </div>
+        <div class="project-images" data-base="images/project-annyeongyeobo"></div>
+      </article>
+
+      <article class="project" id="paldo-tteokbang">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2017</p>
+            <h2 class="project-title"><span lang="ko">〈팔도 떡방〉 만화</span><span lang="en">Comic 〈Paldo Rice Cake Shop〉</span></h2>
+            <p class="project-meta" lang="ko">수영팔도시장, 4쪽</p>
+            <p class="project-meta" lang="en">Suyeong Paldo Market, 4 pages</p>
+          </div>
+        </div>
+        <div class="project-images" data-base="images/project-paldo-tteokbang"></div>
+      </article>
+
+      <article class="project" id="kbs-youth">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2016</p>
+            <h2 class="project-title"><span lang="ko">〈청춘 일러스트〉 삽화</span><span lang="en">Illustrations for 〈Youth Illustration〉</span></h2>
+            <p class="project-meta" lang="ko">부산 KBS</p>
+            <p class="project-meta" lang="en">KBS Busan</p>
+          </div>
+        </div>
+        <div class="project-images" data-base="images/project-kbs-youth"></div>
+      </article>
+
+      <article class="project" id="stalker">
+        <div class="project-info">
+          <div class="project-cap">
+            <p class="project-when">2016</p>
+            <h2 class="project-title"><span lang="ko">〈스토커〉 캐릭터 콘셉트와 만화</span><span lang="en">Character concept and comic for 〈Stalker〉</span></h2>
+            <p class="project-meta" lang="ko">부산 콘텐츠코리아랩, 5쪽</p>
+            <p class="project-meta" lang="en">Content Korea Lab Busan, 5 pages</p>
+          </div>
+        </div>
+        <div class="project-images" data-base="images/project-stalker"></div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <p>© 2026 <span lang="ko">안예리</span><span lang="en">Ahn Yeri</span></p>
+    <p><span lang="ko">마지막 수정 2026년 12월</span><span lang="en">Last updated December 2026</span></p>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Image viewer">
+  <button class="viewer-close" type="button"><span lang="ko">닫기</span><span lang="en">Close</span></button>
+  <img alt="">
+  <div class="viewer-caption"></div>
+</dialog>
+
+</body>
+</html>
