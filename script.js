@@ -32,6 +32,24 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  /* 논문 원문: papers 폴더에 PDF 가 있으면 읽기·열기·내려받기, 없으면 '원문 준비 중' */
+  Array.prototype.slice.call(document.querySelectorAll('.pdf[data-pdf]')).forEach(function (box) {
+    var src = box.getAttribute('data-pdf');
+    var title = box.getAttribute('data-title') || '';
+    function empty() {
+      box.innerHTML = '<p class="pdf-empty"><span lang="ko">원문 준비 중입니다.</span><span lang="en">Full text coming soon.</span></p>';
+    }
+    fetch(src, { method: 'HEAD', cache: 'no-store' }).then(function (r) {
+      if (!r.ok) return empty();
+      box.innerHTML =
+        '<p class="pdf-actions">' +
+          '<a class="btn" href="' + src + '" target="_blank" rel="noopener"><span lang="ko">PDF 열기</span><span lang="en">Open PDF</span></a>' +
+          '<a class="pdf-download" href="' + src + '" download><span lang="ko">내려받기</span><span lang="en">Download</span></a>' +
+        '</p>' +
+        '<iframe class="pdf-frame" src="' + src + '#view=FitH" title="' + title.replace(/"/g, '&quot;') + '" loading="lazy"></iframe>';
+    }).catch(empty);
+  });
+
   /* 그림을 누르면 크게 보기 (링크로 된 웹툰 표지는 제외) */
   var viewer = document.getElementById('viewer');
   if (!viewer || typeof viewer.showModal !== 'function') return;

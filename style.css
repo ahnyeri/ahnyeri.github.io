@@ -307,6 +307,9 @@ html[data-lang="en"] .rows li { grid-template-columns: 8.25rem minmax(0, 1fr); }
   padding-top: 0.1rem;
 }
 .paper { display: block; font-family: var(--head); font-weight: 600; }
+a.paper { color: var(--ink); text-decoration: none; }
+a.paper:hover { color: var(--wine); text-decoration: underline; }
+.cols > div > .sub-head:first-child { margin-top: 0; }
 .paper-meta { display: block; margin-top: 0.15rem; font-size: 0.9rem; color: var(--muted); }
 
 /* 관심 주제 */
@@ -333,6 +336,45 @@ html[data-lang="en"] .rows li { grid-template-columns: 8.25rem minmax(0, 1fr); }
 .frame--art.is-empty { aspect-ratio: 4 / 5; background: var(--panel); }
 .gallery .work { scroll-margin-top: calc(var(--header-h) + 1.5rem); }
 .gallery .work:target .work-title { color: var(--wine); }
+
+/* ---------- 논문 원문 페이지 ---------- */
+.paper-entry {
+  max-width: 54rem;
+  padding: 2.25rem 0 2.75rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+.paper-status { font-size: 0.875rem; color: var(--muted); }
+.paper-heading {
+  margin-top: 0.35rem;
+  font-family: var(--head);
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.45;
+}
+.paper-entry:target .paper-heading { color: var(--wine); }
+.paper-entry .paper-meta { margin-top: 0.4rem; font-size: 0.95rem; }
+.paper-summary { margin-top: 0.9rem; max-width: 44rem; }
+.pdf { margin-top: 1.5rem; }
+.pdf-actions { display: flex; align-items: center; gap: 1.25rem; }
+.pdf-download { font-family: var(--nav); font-size: 0.875rem; color: var(--muted); }
+.pdf-frame {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  margin-top: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--tint);
+}
+.pdf-empty {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  background: var(--tint);
+  border-radius: 2px;
+}
 
 /* ---------- 연락 ---------- */
 .contact {
@@ -398,6 +440,7 @@ html[data-lang="en"] .rows li { grid-template-columns: 8.25rem minmax(0, 1fr); }
 
 /* ---------- 태블릿 ---------- */
 @media (max-width: 960px) {
+  .cols > div:not(:first-child) > .sub-head:first-child { margin-top: 3rem; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cols { grid-template-columns: minmax(0, 1fr); }
   .cols .sub-title { margin-top: 3rem; }
@@ -425,6 +468,8 @@ html[data-lang="en"] .rows li { grid-template-columns: 8.25rem minmax(0, 1fr); }
   .hero-title { font-size: clamp(3.5rem, 17vw, 4.75rem); }
   .hero-role { margin-top: 2rem; }
   .gallery { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  /* 휴대폰은 PDF 를 페이지 안에 띄우지 못하는 경우가 많아 'PDF 열기' 버튼만 보여 줍니다 */
+  .pdf-frame { display: none; }
   .grid--serial { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* 홀수 개일 때 마지막 표지는 가운데로 */
   .grid--serial .work:last-child:nth-child(odd) {
