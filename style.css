@@ -256,6 +256,9 @@ a:hover { text-decoration-color: currentColor; }
   letter-spacing: 0;
   color: var(--ink);
   margin-bottom: 2.75rem;
+  /* 타이틀과 내용 사이를 나누는 선 */
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--ink);
 }
 
 .sub-title {
@@ -337,7 +340,7 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
 .section--page { padding-top: clamp(2.5rem, 6vh, 4rem); }
 .back { font-family: var(--nav); font-size: 0.875rem; margin-bottom: 1.5rem; }
 .back a { color: var(--muted); }
-.page-lead { margin: -1.75rem 0 2.75rem; color: var(--muted); }
+.page-lead { margin: -1rem 0 2.75rem; color: var(--muted); }
 
 /* ---------- AYR 자기소개 페이지 ---------- */
 .about-intro { margin-bottom: 3.5rem; }
@@ -446,7 +449,7 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
   background: var(--dark);
   color: var(--on-dark);
 }
-.contact .section-title { color: var(--on-dark); margin-bottom: 1.5rem; }
+.contact .section-title { color: var(--on-dark); margin-bottom: 1.75rem; border-bottom-color: rgba(242, 242, 240, 0.55); }
 .contact-lead { font-size: 1.15rem; margin-bottom: 0.4rem; opacity: 0.9; }
 .contact-mail { font-size: 1.15rem; opacity: 0.9; }
 .mail { text-decoration-color: rgba(242, 242, 240, 0.4); }
