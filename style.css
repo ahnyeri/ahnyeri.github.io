@@ -120,6 +120,7 @@ a:hover { text-decoration-color: currentColor; }
 }
 .nav a { color: var(--muted); text-decoration: none; white-space: nowrap; }
 .nav a:hover { color: var(--wine); }
+.nav a[aria-current="page"] { color: var(--ink); }
 
 .lang-switch { display: flex; font-family: var(--nav); font-size: 0.8rem; font-weight: 400; }
 .lang-switch button {
@@ -142,39 +143,52 @@ a:hover { text-decoration-color: currentColor; }
   text-align: center;
 }
 
+/* 첫 화면: 위 선 — 큰 타이틀 — 선 사이 부제 — Works 버튼
+   글자 크기와 간격은 첫 화면 너비(cqi)에 맞춰 함께 커지고 작아집니다. */
+.hero-inner { width: 100%; container-type: inline-size; }
+
 .hero-title {
+  border-top: 1px solid var(--ink);
+  padding-top: 7.6cqi;
   font-family: var(--title);
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(4rem, 8vw, 6.75rem);
+  font-size: clamp(3.5rem, 13vw, 11.5rem);
+  font-size: 16.6cqi;
   line-height: 1;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
 
 .hero-sub {
-  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-top: 8cqi;
   font-family: var(--head);
-  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  font-size: clamp(1rem, 2.08cqi, 1.5rem);
   font-weight: 500;
   line-height: 1.5;
+  white-space: nowrap;
 }
+.hero-sub::before,
+.hero-sub::after { content: ""; flex: 1 1 0; border-top: 1px solid var(--ink); }
 
-.hero-role {
-  margin-top: 2.5rem;
-  font-family: var(--head);
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--muted);
+.hero-actions { margin-top: max(1.5rem, 5cqi); }
+
+/* Works: 포인트 색 네모 버튼 */
+.hero-btn {
+  display: inline-block;
+  padding: 0.62em 1.95em;
+  background: var(--wine);
+  color: var(--on-wine);
+  font-family: var(--nav);
+  font-size: clamp(1rem, 2.1cqi, 1.5rem);
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.2s;
 }
-
-.hero-mail {
-  margin-top: 0.2rem;
-  font-size: 0.95rem;
-  color: var(--muted);
-}
-
-.hero-actions { margin-top: 1.75rem; }
+.hero-btn:hover { background: #6F1A20; }
 
 /* 글씨 크기에 맞춘 작은 타원 버튼 */
 .btn {
@@ -190,17 +204,6 @@ a:hover { text-decoration-color: currentColor; }
   transition: background-color 0.2s;
 }
 .btn:hover { background: #6F1A20; }
-
-/* 첫 화면 Works: 도형 없이 포인트 색 글자만 */
-.hero-link {
-  font-family: var(--nav);
-  font-size: 0.875rem;
-  line-height: 1.4;
-  color: var(--wine);
-  text-decoration: none;
-  text-underline-offset: 0.2em;
-}
-.hero-link:hover { color: #6F1A20; text-decoration: underline; }
 
 /* ---------- 그림 칸 ---------- */
 .frame {
@@ -242,7 +245,7 @@ a:hover { text-decoration-color: currentColor; }
   padding: clamp(4rem, 9vh, 6.5rem) 0;
 }
 #works { border-top: 1px solid var(--line); }
-#research, #cv { background: var(--tint); }
+#research { background: var(--tint); }
 
 .section-title {
   font-family: var(--title);
@@ -335,6 +338,15 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
 .back { font-family: var(--nav); font-size: 0.875rem; margin-bottom: 1.5rem; }
 .back a { color: var(--muted); }
 .page-lead { margin: -1.75rem 0 2.75rem; color: var(--muted); }
+
+/* ---------- AYR 자기소개 페이지 ---------- */
+.about-intro { margin-bottom: 3.5rem; }
+.about-name { font-family: var(--head); font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 700; line-height: 1.3; }
+.about-role { margin-top: 0.35rem; font-family: var(--head); font-size: 1.1rem; font-weight: 500; color: var(--muted); }
+.about-roles p { max-width: 34rem; }
+.about-more { margin-top: 0.9rem; }
+.about-cv { margin-top: 4.5rem; }
+.about-cv > div { scroll-margin-top: calc(var(--header-h) + 1rem); }
 .gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -517,8 +529,6 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
 
   .brand img { height: 2.2rem; }
   .hero { min-height: calc(64svh - var(--header-h)); padding: 2.5rem 0 3rem; }
-  .hero-title { font-size: clamp(3.5rem, 17vw, 4.75rem); }
-  .hero-role { margin-top: 2rem; }
   .gallery { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
   /* 휴대폰은 PDF 를 페이지 안에 띄우지 못하는 경우가 많아 'PDF 열기' 버튼만 보여 줍니다 */
   .pdf-frame { display: none; }
