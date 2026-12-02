@@ -191,6 +191,17 @@ a:hover { text-decoration-color: currentColor; }
 }
 .btn:hover { background: #6F1A20; }
 
+/* 첫 화면 Works: 도형 없이 포인트 색 글자만 */
+.hero-link {
+  font-family: var(--nav);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--wine);
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+}
+.hero-link:hover { color: #6F1A20; text-decoration: underline; }
+
 /* ---------- 그림 칸 ---------- */
 .frame {
   position: relative;
