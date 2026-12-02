@@ -343,11 +343,17 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
 .page-lead { margin: -1rem 0 2.75rem; color: var(--muted); }
 
 /* ---------- AYR 자기소개 페이지 ---------- */
-.about-intro { margin-bottom: 3.5rem; }
+/* 이름·소개는 오른쪽 정렬 */
+.about-intro { margin-bottom: 3.25rem; text-align: right; }
 .about-name { font-family: var(--head); font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 700; line-height: 1.3; }
 .about-role { margin-top: 0.35rem; font-family: var(--head); font-size: 1.1rem; font-weight: 500; color: var(--muted); }
-.about-roles p { max-width: 34rem; }
-.about-more { margin-top: 0.9rem; }
+.about-roles { display: grid; justify-items: end; gap: 2.75rem; text-align: right; }
+.about-roles > div { max-width: 44rem; }
+.about-roles .sub-title { margin: 0 0 0.9rem; }
+.about-roles a { color: inherit; text-decoration-color: #CFCFCA; }
+.about-roles a:hover { color: var(--wine); text-decoration-color: currentColor; }
+.about-papers { list-style: none; margin-top: 0.6rem; padding: 0; }
+.about-papers li { margin-top: 0.3rem; }
 .about-cv { margin-top: 4.5rem; }
 .about-cv > div { scroll-margin-top: calc(var(--header-h) + 1rem); }
 .gallery {

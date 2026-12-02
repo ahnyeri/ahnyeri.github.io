@@ -26,8 +26,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-  <link rel="stylesheet" href="style.css?v=10">
-  <script src="script.js?v=10" defer></script>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script src="script.js?v=11" defer></script>
 </head>
 <body>
 
@@ -52,7 +52,8 @@
 
 <main id="main">
   <!-- ═════════ AYR: 자기소개 ═════════
-       ✏️ 소개 문장은 <p lang="ko"> 와 <p lang="en"> 을 함께 고쳐 주세요.
+       ✏️ 소개 문장은 <p lang="ko"> 와 <p lang="en"> 을 함께 고쳐 주세요. 이름·소개는 오른쪽 정렬입니다.
+       ✏️ 논문을 추가하려면 <ul class="about-papers"> 안의 <li> 한 줄을 복사해 제목·연도·링크를 바꾸세요.
        ✏️ 학력·수상은 index.html 에서 이 페이지로 옮겨 왔습니다. 한 줄 = <li> 하나. -->
   <section class="section section--page" aria-labelledby="h-about">
     <div class="wrap">
@@ -63,18 +64,20 @@
         <p class="about-role"><span lang="ko">웹툰작가, 웹툰연구원</span><span lang="en">Webtoon artist and webtoon researcher</span></p>
       </div>
 
-      <div class="cols about-roles">
+      <div class="about-roles">
         <div>
           <h2 class="sub-title"><span lang="ko">웹툰작가</span><span lang="en">Webtoon artist</span></h2>
-          <p lang="ko">〈사랑은 비를 타고〉, 〈이너뷰티 클리닉〉, 〈기이한고〉를 연재했습니다.</p>
-          <p lang="en">Creator of the serials 〈Love Falls Like Rain〉, 〈Inner Beauty Clinic〉 and 〈Uncanny High School〉.</p>
-          <p class="about-more"><a class="more" href="index.html#works"><span lang="ko">작품 보기</span><span lang="en">See works</span></a></p>
+          <p lang="ko"><a href="projects.html#inner-beauty-clinic">〈이너뷰티 클리닉〉</a>(2024), <a href="projects.html#love-falls-like-rain">〈사랑은 비를 타고〉</a>(2021~2022), <a href="projects.html#giihango">〈기이한고〉</a>(2017) 연재.</p>
+          <p lang="en">Serialized <a href="projects.html#inner-beauty-clinic">〈Inner Beauty Clinic〉</a> (2024), <a href="projects.html#love-falls-like-rain">〈Love Falls Like Rain〉</a> (2021–2022) and <a href="projects.html#giihango">〈Uncanny High School〉</a> (2017).</p>
         </div>
         <div>
           <h2 class="sub-title"><span lang="ko">웹툰연구원</span><span lang="en">Webtoon researcher</span></h2>
-          <p lang="ko">부산대학교 대학원 디자인학과 석사과정에서 웹툰의 연령등급과 독자, 창작 환경과 기술, 장르 서사와 여성 인물을 연구합니다.</p>
-          <p lang="en">MA student in the Department of Design at Pusan National University, studying age ratings and readers, tools and the working artist, and genre and women characters in webtoons.</p>
-          <p class="about-more"><a class="more" href="index.html#research"><span lang="ko">연구 보기</span><span lang="en">See research</span></a></p>
+          <p lang="ko">웹툰 연령등급, 창작환경과 기술에 대해 연구.</p>
+          <p lang="en">Research on webtoon age ratings, and on creative environments and technology.</p>
+          <ul class="about-papers">
+            <li><a href="papers.html#15se-rating"><span lang="ko">「15세이용가는 어떻게 전달되는가」</span><span lang="en">[How Is the “15+” Rating Communicated?]</span></a>(2026)</li>
+            <li><a href="papers.html#digital-creative-environment"><span lang="ko">「웹툰 작가의 신체적 한계 극복과 디지털 창작환경의 역할」</span><span lang="en">“Overcoming Physical Limitations of Webtoon Artists and the Role of the Digital Creative Environment”</span></a>(2026)</li>
+          </ul>
         </div>
       </div>
 
