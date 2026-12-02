@@ -205,8 +205,8 @@ Works › 활동의 만화규장각 인터뷰와 기획기사는 만화규장각
 - [x] 공동저자 영문 표기: Yoon Kiheon
 - [ ] 영어 화면의 대괄호 `[ ]` 제목과 전시·기관 영문명은 임시 번역입니다. 공식 영문명이 있으면 바꿔 주세요.
 - [ ] 플랫폼 영문 표기: KTOON, Blice, Comictong
-- [x] 영어 작품명: 〈Uncanny High School〉(기이한고), 〈NASSA〉(나싸), 〈Open Middle Closing〉(오미마), 〈So long, love〉(안녕여보)
+- [x] 영어 작품명: 〈Uncanny High School〉(기이한고), 〈NASSA〉(나싸), 〈Open Middle Closing〉(오미마), 〈The last goodbye〉(안녕여보)
 - [ ] 봄 학술대회 논문 PDF (`papers/digital-creative-environment.pdf`)
 - [ ] 〈이너뷰티 클리닉〉, 〈기이한고〉 볼 수 있는 주소 (케이툰 2025.12.31, 블라이스 2026.06.30 서비스 종료)
 - [ ] 『만화애니메이션연구』 게재 후 논문 주소 (`papers.html`의 `data-href`)
-- [ ] 〈안녕여보〉 영상 (유튜브 주소 또는 MP4 파일)
+- [x] 〈안녕여보〉 영상: 유튜브 https://youtu.be/F5AA0oWfE0U
