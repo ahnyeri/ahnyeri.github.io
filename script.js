@@ -115,7 +115,7 @@
     if (!frame || frame.classList.contains('is-empty')) return;
     var img = frame.querySelector('img');
     if (!img || !img.complete || !img.naturalWidth) return;
-    vImg.src = img.currentSrc || img.src;
+    vImg.src = img.getAttribute('data-full') || img.currentSrc || img.src;
     vImg.alt = img.alt;
     var holder = frame.closest('figure') || frame.closest('.project');
     var cap = holder && holder.querySelector('figcaption, .project-cap');

@@ -159,12 +159,16 @@ Works › 활동의 만화규장각 인터뷰와 기획기사는 만화규장각
 | `serial-innerbeauty.jpg` | 웹툰 〈이너뷰티 클리닉〉 표지 | 세로 3:4 |
 | `serial-loverain.jpg` | 웹툰 〈사랑은 비를 타고〉 표지 | 세로 3:4 |
 | `serial-giihango.jpg` | 웹툰 〈기이한고〉 표지 | 세로 3:4 |
-| `ex-putto-place.jpg` | 전시 〈풋토의 자리〉 | 자유 |
-| `ex-world.jpg` | 전시 〈세계〉 | 자유 |
-| `ex-his-name-is-putto.jpg` | 전시 〈His Name is Putto〉 | 자유 |
-| `ex-innerbeauty.jpg` | 전시 〈이너뷰티 클리닉〉 | 자유 |
-| `ex-call-him-putto.jpg` | 전시 〈Call Him Put-to〉 | 자유 |
-| `ex-new-sprout.jpg` | 전시 〈미지의 새싹〉 | 자유 |
+| `ex-putto-place.jpg` + `-thumb.jpg` | 전시 〈풋토의 자리〉 | 자유 |
+| `ex-world.jpg` + `-thumb.jpg` | 전시 〈세계〉 | 자유 |
+| `ex-his-name-is-putto.jpg` + `-thumb.jpg` | 전시 〈His Name is Putto〉 | 자유 |
+| `ex-innerbeauty.jpg` + `-thumb.jpg` | 전시 〈이너뷰티 클리닉〉 | 자유 |
+| `ex-call-him-putto.jpg` + `-thumb.jpg` | 전시 〈Call Him Put-to〉 | 자유 |
+| `ex-unknown-sprout.jpg` + `-thumb.jpg` | 전시 〈미지의 새싹〉 | 자유 |
+| `ex-kcm-newyear-2027.jpg` + `-thumb.jpg` | 한국만화박물관 2027 신년카툰전 | 자유 |
+| `ex-coweko-winter-2026.jpg` + `-thumb.jpg` | 한국만화웹툰학회 겨울 국제초대전 | 자유 |
+
+전시 그림은 두 장씩 올립니다. `ex-….jpg`는 누르면 보이는 큰 그림(긴 변 2400px 정도), `ex-…-thumb.jpg`는 목록용 작은 그림(긴 변 1000px 정도)입니다. 저장소가 공개라 원본 해상도 파일은 올리지 않는 것이 좋습니다.
 
 ### 그림 크기 권장
 | 종류 | 비율 | 권장 크기 | 용량 |
@@ -186,7 +190,7 @@ Works › 활동의 만화규장각 인터뷰와 기획기사는 만화규장각
 
 파일 맨 위 `:root { ... }` 안의 `#FFFFFF` 같은 색 값만 바꾸면 사이트 전체에 반영됩니다. 각 줄 옆에 무슨 색인지 설명이 있습니다.
 
-`style.css`나 `script.js`를 고친 뒤에는 모든 `.html` 파일 위쪽의 `?v=13`(각 두 곳)을 `?v=14`로 바꿔 주세요(다음엔 15, 16…). 그래야 방문자 브라우저가 예전 디자인을 붙잡고 있지 않습니다.
+`style.css`나 `script.js`를 고친 뒤에는 모든 `.html` 파일 위쪽의 `?v=14`(각 두 곳)을 `?v=15`로 바꿔 주세요(다음엔 16, 17…). 그래야 방문자 브라우저가 예전 디자인을 붙잡고 있지 않습니다.
 
 ---
 
