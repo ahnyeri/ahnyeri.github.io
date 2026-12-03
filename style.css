@@ -343,18 +343,28 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
 .page-lead { margin: -1rem 0 2.75rem; color: var(--muted); }
 
 /* ---------- AYR 자기소개 페이지 ---------- */
-/* 이름·소개는 오른쪽 정렬 */
-.about-intro { margin-bottom: 3.25rem; text-align: right; }
+/* 이름·소개·연락처는 가운데 */
+.about-intro { text-align: center; }
 .about-name { font-family: var(--head); font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 700; line-height: 1.3; }
 .about-role { margin-top: 0.35rem; font-family: var(--head); font-size: 1.1rem; font-weight: 500; color: var(--muted); }
-.about-roles { display: grid; justify-items: end; gap: 2.75rem; text-align: right; }
-.about-roles > div { max-width: 44rem; }
-.about-roles .sub-title { margin: 0 0 0.9rem; }
-.about-roles a { color: inherit; text-decoration-color: #CFCFCA; }
-.about-roles a:hover { color: var(--wine); text-decoration-color: currentColor; }
-.about-papers { list-style: none; margin-top: 0.6rem; padding: 0; }
-.about-papers li { margin-top: 0.3rem; }
-.about-cv { margin-top: 4.5rem; }
+
+.about-contact { margin-top: 2.25rem; text-align: center; scroll-margin-top: calc(var(--header-h) + 1rem); }
+.about-mail { font-size: 1.05rem; }
+.qr-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem 2.25rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.qr-list a { display: block; color: var(--muted); text-decoration: none; font-family: var(--nav); font-size: 0.875rem; }
+.qr-list a:hover { color: var(--wine); }
+.qr-list img { display: block; width: 7.5rem; height: 7.5rem; margin: 0 auto 0.55rem; object-fit: contain; background: #fff; }
+
+/* 웹툰작가·웹툰연구원·학력·수상: 2칸씩 */
+.about-cv { margin-top: 4.5rem; row-gap: 3.5rem; }
 .about-cv > div { scroll-margin-top: calc(var(--header-h) + 1rem); }
 .gallery {
   display: grid;
@@ -362,10 +372,10 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
   gap: 3rem 1.5rem;
   align-items: start;
 }
-/* 작품은 자르지 않고 원래 비율 그대로 */
-.frame--art { aspect-ratio: auto; background: none; border-radius: 2px; }
-.frame--art img { height: auto; object-fit: contain; }
-.frame--art.is-empty { aspect-ratio: 4 / 5; background: var(--panel); }
+/* 목록에서는 4:5 같은 비율로 가운데를 채워 보이고, 누르면 원래 비율 그대로 크게 보입니다.
+   잘리는 위치를 옮기려면 그 <img> 에 style="object-position: 50% 20%" 처럼 적어 주세요. */
+.frame--art { aspect-ratio: 4 / 5; background: var(--panel); border-radius: 2px; }
+.frame--art img { height: 100%; object-fit: cover; object-position: 50% 50%; }
 .gallery .work { scroll-margin-top: calc(var(--header-h) + 1.5rem); }
 .gallery .work:target .work-title { color: var(--wine); }
 
@@ -544,6 +554,7 @@ a.paper:hover { color: var(--wine); text-decoration: underline; }
   .project { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .project-images { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
   .grid--serial { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qr-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 20rem; margin-left: auto; margin-right: auto; }
   /* 홀수 개일 때 마지막 표지는 가운데로 */
   .grid--serial .work:last-child:nth-child(odd) {
     grid-column: 1 / -1;

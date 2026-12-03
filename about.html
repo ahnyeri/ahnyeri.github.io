@@ -26,8 +26,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-  <link rel="stylesheet" href="style.css?v=11">
-  <script src="script.js?v=11" defer></script>
+  <link rel="stylesheet" href="style.css?v=13">
+  <script src="script.js?v=13" defer></script>
 </head>
 <body>
 
@@ -52,8 +52,8 @@
 
 <main id="main">
   <!-- ═════════ AYR: 자기소개 ═════════
-       ✏️ 소개 문장은 <p lang="ko"> 와 <p lang="en"> 을 함께 고쳐 주세요. 이름·소개는 오른쪽 정렬입니다.
-       ✏️ 논문을 추가하려면 <ul class="about-papers"> 안의 <li> 한 줄을 복사해 제목·연도·링크를 바꾸세요.
+       ✏️ 이름·소개·연락처는 가운데 정렬입니다.
+       ✏️ 웹툰작가·웹툰연구원·학력·수상은 한 줄이 <li> 하나입니다. 위 줄을 복사해 날짜와 글자만 바꾸세요.
        ✏️ 학력·수상은 index.html 에서 이 페이지로 옮겨 왔습니다. 한 줄 = <li> 하나. -->
   <section class="section section--page" aria-labelledby="h-about">
     <div class="wrap">
@@ -64,24 +64,35 @@
         <p class="about-role"><span lang="ko">웹툰작가, 웹툰연구원</span><span lang="en">Webtoon artist and webtoon researcher</span></p>
       </div>
 
-      <div class="about-roles">
-        <div>
-          <h2 class="sub-title"><span lang="ko">웹툰작가</span><span lang="en">Webtoon artist</span></h2>
-          <p lang="ko"><a href="projects.html#inner-beauty-clinic">〈이너뷰티 클리닉〉</a>(2024), <a href="projects.html#love-falls-like-rain">〈사랑은 비를 타고〉</a>(2021~2022), <a href="projects.html#giihango">〈기이한고〉</a>(2017) 연재.</p>
-          <p lang="en">Serialized <a href="projects.html#inner-beauty-clinic">〈Inner Beauty Clinic〉</a> (2024), <a href="projects.html#love-falls-like-rain">〈Love Falls Like Rain〉</a> (2021–2022) and <a href="projects.html#giihango">〈Uncanny High School〉</a> (2017).</p>
-        </div>
-        <div>
-          <h2 class="sub-title"><span lang="ko">웹툰연구원</span><span lang="en">Webtoon researcher</span></h2>
-          <p lang="ko">웹툰 연령등급, 창작환경과 기술에 대해 연구.</p>
-          <p lang="en">Research on webtoon age ratings, and on creative environments and technology.</p>
-          <ul class="about-papers">
-            <li><a href="papers.html#15se-rating"><span lang="ko">「15세이용가는 어떻게 전달되는가」</span><span lang="en">[How Is the “15+” Rating Communicated?]</span></a>(2026)</li>
-            <li><a href="papers.html#digital-creative-environment"><span lang="ko">「웹툰 작가의 신체적 한계 극복과 디지털 창작환경의 역할」</span><span lang="en">“Overcoming Physical Limitations of Webtoon Artists and the Role of the Digital Creative Environment”</span></a>(2026)</li>
-          </ul>
-        </div>
+      <!-- ✏️ 연락처: QR 이미지는 images 폴더의 qr-…png 입니다. 휴대폰에서는 QR을 누르면 바로 연결됩니다. -->
+      <div class="about-contact" id="contact">
+        <p class="about-mail"><a href="mailto:simba0101@pusan.ac.kr">simba0101@pusan.ac.kr</a></p>
+        <ul class="qr-list">
+          <li><a href="https://wa.me/qr/WFO6ZHAVLRIJO1" target="_blank" rel="noopener"><img src="images/qr-whatsapp.png" alt="WhatsApp QR" width="256" height="256" loading="lazy"><span>WhatsApp</span></a></li>
+          <li><a href="https://m.site.naver.com/1OJwD" target="_blank" rel="noopener"><img src="images/qr-instagram.png" alt="Instagram QR" width="256" height="256" loading="lazy"><span><span lang="ko">인스타그램</span><span lang="en">Instagram</span></span></a></li>
+          <li><a href="http://qr.kakao.com/talk/rqe4ZTqcBm96zeJL6O_2zxXmIdo-" target="_blank" rel="noopener"><img src="images/qr-kakaotalk.png" alt="KakaoTalk QR" width="245" height="245" loading="lazy"><span><span lang="ko">카카오톡</span><span lang="en">KakaoTalk</span></span></a></li>
+          <li><a href="https://line.me/ti/p/pNJkw7Sv-7" target="_blank" rel="noopener"><img src="images/qr-line.png" alt="LINE QR" width="256" height="256" loading="lazy"><span>LINE</span></a></li>
+        </ul>
       </div>
 
+      <!-- 웹툰작가·웹툰연구원·학력·수상: 한 줄 = <li> 하나 (날짜 + 내용) -->
       <div class="cols about-cv">
+        <div id="artist">
+          <h2 class="sub-title"><span lang="ko">웹툰작가</span><span lang="en">Webtoon artist</span></h2>
+          <ol class="rows">
+            <li><span class="when">2024</span><span lang="ko"><a href="projects.html#inner-beauty-clinic">〈이너뷰티 클리닉〉</a> 연재</span><span lang="en">Serial, <a href="projects.html#inner-beauty-clinic">〈Inner Beauty Clinic〉</a></span></li>
+            <li><span class="when">2021 ~&nbsp;2022</span><span lang="ko"><a href="projects.html#love-falls-like-rain">〈사랑은 비를 타고〉</a> 연재</span><span lang="en">Serial, <a href="projects.html#love-falls-like-rain">〈Love Falls Like Rain〉</a></span></li>
+            <li><span class="when">2017</span><span lang="ko"><a href="projects.html#giihango">〈기이한고〉</a> 연재</span><span lang="en">Serial, <a href="projects.html#giihango">〈Uncanny High School〉</a></span></li>
+          </ol>
+        </div>
+        <div id="researcher">
+          <h2 class="sub-title"><span lang="ko">웹툰연구원</span><span lang="en">Webtoon researcher</span></h2>
+          <ol class="rows">
+            <li><span class="when"><span lang="ko">연구 분야</span><span lang="en">Focus</span></span><span lang="ko">웹툰 연령등급, 창작환경과 기술</span><span lang="en">Webtoon age ratings; creative environments and technology</span></li>
+            <li><span class="when">2026</span><span><a href="papers.html#15se-rating"><span lang="ko">「15세이용가는 어떻게 전달되는가」</span><span lang="en">[How Is the “15+” Rating Communicated?]</span></a></span></li>
+            <li><span class="when">2026</span><span><a href="papers.html#digital-creative-environment"><span lang="ko">「웹툰 작가의 신체적 한계 극복과 디지털 창작환경의 역할」</span><span lang="en">“Overcoming Physical Limitations of Webtoon Artists and the Role of the Digital Creative Environment”</span></a></span></li>
+          </ol>
+        </div>
         <div id="education">
           <h2 class="sub-title"><span lang="ko">학력</span><span lang="en">Education</span></h2>
           <ol class="rows">
