@@ -4,6 +4,23 @@
    색과 글꼴은 아래 :root 의 값만 바꾸면 사이트 전체에 반영됩니다.
    ========================================================== */
 
+/* 기본 글꼴: 페이퍼로지(Paperlogy, SIL OFL 1.1, fonts/OFL.txt) — 한글·영문 본문.
+   영어 큰 제목(Art You Read, Works 등)은 Space Grotesk 그대로입니다. */
+@font-face {
+  font-family: "Paperlogy";
+  src: url("fonts/Paperlogy-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperlogy";
+  src: url("fonts/Paperlogy-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #FFFFFF;          /* 바탕: 흰색 */
   --stone: #EEECE7;       /* 카드·그림 자리 바탕: 따뜻한 돌색 */
@@ -19,7 +36,7 @@
   --focus: #4C6EE6;       /* 키보드 선택 표시 */
   --on-dark: #FFFFFF;
 
-  --sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
+  --sans: "Paperlogy", "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
           "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
   --display: "Space Grotesk", var(--sans);   /* 영어 큰 제목 */
   --mono: "Space Mono", ui-monospace, var(--sans); /* 날짜 */
@@ -209,7 +226,7 @@ a:hover { color: var(--link); text-decoration-color: currentColor; }
   color: var(--ink);
 }
 
-.hero-actions { margin-top: max(1.5rem, 2.8cqi); }
+.hero-actions { margin-top: max(1.75rem, 3.6cqi); }
 
 /* 검정 알약 버튼 (Works, 전체이력) */
 .hero-btn {
@@ -453,14 +470,15 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
 .about-name {
   font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 500;
-  line-height: 1.25;
+  line-height: 1.15;
   letter-spacing: -0.025em;
   color: var(--primary);
 }
-.about-role { margin-top: 0.5rem; font-size: 1.125rem; color: var(--muted); }
+.about-role { margin-top: 0.2rem; font-size: 1.125rem; line-height: 1.4; letter-spacing: -0.02em; color: var(--muted); }
 
 .about-contact { margin-top: 2.75rem; text-align: center; scroll-margin-top: calc(var(--header-h) + 1rem); }
-.about-mail { font-size: 1.05rem; }
+/* 이름 아래 메일 주소 두 개 */
+.about-mail { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.5rem; margin-top: 1rem; font-size: 1rem; }
 .qr-list {
   display: flex;
   flex-wrap: wrap;
@@ -579,8 +597,10 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
 .frame--thumb { aspect-ratio: 4 / 5; background: var(--stone); border-radius: var(--r-sm); }
 .frame--thumb img { object-fit: cover; }
 /* 가로로 긴 그림 묶음(data-ratio="wide")은 2칸에 가로 비율 그대로 */
-.project-images[data-ratio="wide"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-images[data-ratio] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .project-images[data-ratio="wide"] .frame--thumb { aspect-ratio: 1.414 / 1; }
+/* 영상 장면(data-ratio="video")은 16:9 */
+.project-images[data-ratio="video"] .frame--thumb { aspect-ratio: 16 / 9; }
 .viewer-caption .project-meta { color: rgba(255, 255, 255, 0.72); }
 .viewer-caption .project-when { color: rgba(255, 255, 255, 0.6); }
 
@@ -608,7 +628,7 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
   line-height: 1.35;
   letter-spacing: -0.02em;
 }
-.contact-mail { margin-top: 2rem; }
+.contact-mail { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .contact .mail {
   display: inline-block;
   padding: 0.8rem 1.6rem;
