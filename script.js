@@ -123,6 +123,7 @@
     viewer.showModal();
   });
   viewer.addEventListener('click', function (e) {
-    if (e.target === viewer || e.target.closest('.viewer-close')) viewer.close();
+    /* 바깥, 닫기 단추, 크게 본 그림을 누르면 닫힘 */
+    if (e.target === viewer || e.target === vImg || e.target.closest('.viewer-close')) viewer.close();
   });
 })();

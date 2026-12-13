@@ -474,7 +474,7 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
   letter-spacing: -0.025em;
   color: var(--primary);
 }
-.about-role { margin-top: 0.2rem; font-size: 1.125rem; line-height: 1.4; letter-spacing: -0.02em; color: var(--muted); }
+.about-role { margin-top: 0.65rem; font-size: 1.125rem; line-height: 1.4; letter-spacing: -0.02em; color: var(--muted); }
 
 .about-contact { margin-top: 2.75rem; text-align: center; scroll-margin-top: calc(var(--header-h) + 1rem); }
 /* 이름 아래 메일 주소 두 개 */
@@ -503,6 +503,25 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
 .qr-list img { display: block; width: 7.5rem; height: 7.5rem; margin: 0 auto 0.65rem; object-fit: contain; background: #fff; }
 
 .about-cv { margin-top: 5.5rem; row-gap: 4rem; }
+/* 두 줄 항목: 첫 줄 제목, 둘째 줄 작은 글씨 정보 */
+.row-title { display: block; }
+.row-meta { display: block; margin-top: 0.3rem; font-size: 0.875rem; line-height: 1.5; color: var(--muted); }
+/* 〈 〉·「 」 안의 글자는 한 줄에서 끊기지 않게 */
+.keep { display: inline-block; }
+a .keep { text-decoration: inherit; }
+/* 연구 분야: '전시 그림 보기' 단추와 같은 둥근 테두리, 누르는 단추는 아님 */
+.keywords { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 1.5rem; }
+.tag {
+  display: inline-block;
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--primary);
+  border-radius: var(--r-pill);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--primary);
+  white-space: nowrap;
+}
 .rows li.rows-note { display: block; padding: 1rem 0; font-weight: 500; color: var(--primary); }
 .about-actions { margin-top: 2.5rem; text-align: center; }
 .cv { max-width: none; }
@@ -606,6 +625,13 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
 
 /* ---------- 영상 페이지 ---------- */
 .film { max-width: 60rem; }
+/* 웹툰 회차 보기 */
+.reader { max-width: 800px; margin: 0 auto; }
+.reader > .paper-heading,
+.reader > .paper-meta { text-align: center; }
+.reader-strip { margin-top: 2rem; }
+.reader-strip img { display: block; width: 100%; height: auto; }
+.reader-end { margin: 2.5rem 0 0; }
 .video { margin-top: 1.75rem; }
 .video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: var(--r-md); overflow: hidden; }
 .video-frame iframe,
@@ -622,8 +648,7 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
 }
 .contact .section-title { color: var(--on-dark); margin-bottom: 2.25rem; border-bottom-color: rgba(255, 255, 255, 0.3); }
 .contact-lead {
-  max-width: 40rem;
-  font-size: clamp(1.375rem, 2.6vw, 2rem);
+  font-size: clamp(1.375rem, 2.4vw, 2rem);
   font-weight: 400;
   line-height: 1.35;
   letter-spacing: -0.02em;
@@ -672,6 +697,7 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
   max-height: 80vh;
   margin: 0 auto;
   border-radius: var(--r-sm);
+  cursor: zoom-out;
 }
 .viewer-caption { margin-top: 1rem; text-align: center; font-size: 0.95rem; }
 .viewer-caption .work-title { color: var(--on-dark); }
@@ -771,6 +797,11 @@ a.paper:hover { color: var(--link); text-decoration: underline; }
   .rows li,
   html[data-lang="en"] .rows li { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; padding: 0.95rem 0; }
   .contact > .wrap { padding: 2.25rem 1.5rem; border-radius: var(--r-md); }
+  /* 연구 분야 단추: 휴대폰에서 한 줄에 들어오도록 조금 작게 */
+  .keywords { gap: 0.375rem; }
+  .tag { padding: 0.25rem 0.7rem; font-size: 0.75rem; }
+  /* 연락 문장은 휴대폰에서도 한 줄로: 화면 폭에 맞춰 글자 크기를 줄입니다 */
+  html[data-lang="ko"] .contact-lead { white-space: nowrap; font-size: min(1.375rem, calc((100vw - 88px) / 21.3)); }
   .colophon .wrap { flex-direction: column; gap: 0.2rem; }
 }
 
